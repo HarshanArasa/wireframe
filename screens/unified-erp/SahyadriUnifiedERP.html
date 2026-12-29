@@ -1,0 +1,1817 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahyadri ERP — Projects &amp; Skill Lab Management System</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e8e27c721aa610ff===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#173B65',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EBF1FF',
+        'on-primary-container': '#173B65',
+        'secondary': '#2563EB',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#DBE1FF',
+        'on-secondary-container': '#002A78',
+        'background': '#F8FAFC',
+        'on-background': '#1E293B',
+        'surface': '#FFFFFF',
+        'on-surface': '#1E293B',
+        'surface-container-low': '#F8FAFC',
+        'surface-container': '#F1F5F9',
+        'surface-container-high': '#E2E8F0',
+        'on-surface-variant': '#64748B',
+        'outline': '#94A3B8',
+        'outline-variant': '#E2E8F0',
+        'success': '#16A34A',
+        'on-success': '#272727',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#F59E0B',
+        'on-warning': '#1E293B',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+        'neutral': '#64748B',
+        'on-neutral': '#FFFFFF',
+        'neutral-container': '#F1F5F9',
+        'on-neutral-container': '#334155',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-screen flex bg-background">
+    <!-- Collapsible Left Sidebar -->
+    <aside id="erp-sidebar" class="w-64 shrink-0 bg-primary text-on-primary min-h-screen flex flex-col justify-between transition-colors duration-state-change">
+      <div class="flex flex-col">
+        <div class="h-16 px-5 flex items-center gap-3 border-b border-on-primary/15">
+          <div class="w-8 h-8 rounded-sm bg-secondary text-on-secondary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+          </div>
+          <div class="sidebar-label flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-on-primary truncate" data-design-text-token="title-md">Sahyadri ERP</span>
+            <span id="sidebar-role-label" class="font-label text-label-sm text-on-primary/75 truncate" data-design-text-token="label-sm">Project Coordinator</span>
+          </div>
+        </div>
+
+        <nav id="sidebar-nav" aria-label="Primary Role Navigation" class="p-3 flex flex-col gap-1">
+          <!-- Populated dynamically by role -->
+        </nav>
+      </div>
+
+      <div class="p-4 border-t border-on-primary/15">
+        <div class="sidebar-label flex flex-col gap-1">
+          <span class="font-label text-label-sm text-on-primary/70" data-design-text-token="label-sm">Academic Cycle</span>
+          <span class="font-mono text-mono-sm text-on-primary" data-design-text-token="mono-sm">AY 2026–27 · ODD</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Utility Bar -->
+      <header class="h-16 bg-surface border-b border-outline-variant px-6 flex items-center justify-between gap-4 sticky top-0 z-20">
+        <div class="flex items-center gap-4 min-w-0">
+          <button id="sidebar-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle sidebar navigation" class="inline-flex items-center justify-center w-9 h-9 rounded-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+
+          <!-- Interactive Role Switcher -->
+          <label class="flex items-center gap-2">
+            <span class="font-label text-label-sm text-on-surface-variant hidden sm:inline" data-design-text-token="label-sm">Portal Role:</span>
+            <select id="role-switcher" aria-label="Switch ERP Role Portal" class="px-3 py-1.5 rounded-sm bg-surface-container-low border border-outline-variant font-label text-label-sm text-primary focus:border-secondary focus:ring-1 focus:ring-secondary">
+              <option value="coordinator">Project Coordinator</option>
+              <option value="guide">Faculty Guide</option>
+              <option value="student">Student</option>
+              <option value="skill_lab">Skill Lab Coordinator</option>
+              <option value="exam">Examination Section</option>
+              <option value="external">External Examiner</option>
+              <option value="hod">HOD</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="relative w-64 hidden lg:block">
+            <span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="global-search" type="search" placeholder="Filter current table..." aria-label="Global search" class="w-full pl-9 pr-3 py-1.5 rounded-sm bg-surface-container-low border border-outline-variant text-body-sm text-on-surface placeholder:text-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary">
+          </div>
+
+          <div class="relative">
+            <button id="notif-btn" type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+              <span id="notif-dot" data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Unread notifications" class="absolute top-2 right-2 w-2 h-2 rounded-full bg-error"></span>
+            </button>
+            <div id="notif-popover" hidden class="absolute right-0 mt-2 w-80 bg-surface border border-outline-variant rounded shadow-md z-30 p-4 flex flex-col gap-3">
+              <div class="flex items-center justify-between border-b border-outline-variant pb-2">
+                <span class="font-title text-title-md text-on-surface">Notifications</span>
+                <button id="notif-clear" type="button" class="font-label text-label-sm text-secondary hover:underline">Mark read</button>
+              </div>
+              <div class="flex flex-col gap-2 text-body-sm">
+                <div class="p-2 rounded-sm bg-surface-container-low border border-outline-variant">GRP-CSE-019 submitted a new project topic for approval.</div>
+                <div class="p-2 rounded-sm bg-surface-container-low border border-outline-variant">SKL-204 certificate verification queue has 41 pending items.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="h-6 w-px bg-outline-variant"></div>
+
+          <div class="flex items-center gap-3">
+            <div id="user-initials" class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label text-label-sm">RK</div>
+            <div class="hidden sm:flex flex-col">
+              <span id="user-name" class="font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Dr. Ramesh Kulkarni</span>
+              <span id="user-subtitle" class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">CSE Project Coordinator</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Dynamic Content -->
+      <main id="erp-main-view" class="flex-1 p-6 flex flex-col gap-6 max-w-[1440px] w-full mx-auto">
+        <!-- Rendered dynamically for each route -->
+      </main>
+    </div>
+  </div>
+
+  <!-- Interactive Action Modal -->
+  <div id="erp-modal" hidden class="fixed inset-0 z-40 bg-on-surface/40 flex items-center justify-center p-4">
+    <div class="bg-surface border border-outline-variant rounded shadow-lg max-w-lg w-full p-6 flex flex-col gap-4">
+      <div class="flex items-center justify-between border-b border-outline-variant pb-3">
+        <h2 id="modal-title" class="font-headline text-headline-md text-on-surface">Action</h2>
+        <button id="modal-close" type="button" aria-label="Close modal" class="w-8 h-8 rounded-sm text-on-surface-variant hover:bg-surface-container inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="modal-body" class="flex flex-col gap-3"></div>
+      <div class="flex justify-end gap-2 border-t border-outline-variant pt-3">
+        <button id="modal-cancel" type="button" class="px-4 py-2 rounded-sm border border-outline-variant bg-surface text-primary font-label text-label-sm">Cancel</button>
+        <button id="modal-confirm" type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary hover:bg-secondary font-label text-label-sm">Confirm &amp; Save</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Toast Feedback -->
+  <div id="erp-toast" hidden role="status" class="fixed top-20 right-6 z-50 bg-primary text-on-primary px-4 py-3 rounded-sm shadow-md flex items-center gap-2 font-label text-label-sm">
+    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+    <span id="toast-msg">Action completed</span>
+  </div>
+
+  <script>
+    (function () {
+      const ROLES = {
+        coordinator: {
+          label: 'Project Coordinator',
+          userName: 'Dr. Ramesh Kulkarni',
+          userInitials: 'RK',
+          userSubtitle: 'CSE Project Coordinator',
+          nav: [
+            { id: 'coord-dashboard', label: 'Project Dashboard', icon: 'dashboard' },
+            { id: 'coord-groups', label: 'Project Groups & Wizard', icon: 'groups' },
+            { id: 'coord-topics', label: 'Topic Approvals', icon: 'lightbulb' },
+            { id: 'coord-diaries', label: 'Project Diary Reports', icon: 'menu_book' },
+            { id: 'coord-reviews', label: 'Project Reviews', icon: 'rate_review' },
+            { id: 'coord-stages', label: 'Stage & Marks Config', icon: 'grading' },
+            { id: 'coord-docs', label: 'Project Documents', icon: 'folder_shared' }
+          ]
+        },
+        guide: {
+          label: 'Faculty Guide',
+          userName: 'Dr. Kavitha Rao',
+          userInitials: 'KR',
+          userSubtitle: 'Associate Professor · CSE',
+          nav: [
+            { id: 'guide-groups', label: 'Assigned Groups', icon: 'dashboard' },
+            { id: 'guide-diary', label: 'Topics & Weekly Diary', icon: 'edit_calendar' },
+            { id: 'guide-attendance', label: 'Attendance & Marks', icon: 'grading' },
+            { id: 'guide-docs', label: 'Upload Project Report', icon: 'upload_file' }
+          ]
+        },
+        student: {
+          label: 'Student Portal',
+          userName: 'Ananya Shetty',
+          userInitials: 'AS',
+          userSubtitle: '4SF23CS042 · Sem 7 CSE',
+          nav: [
+            { id: 'stud-activities', label: 'Academic Activities', icon: 'apps' },
+            { id: 'stud-dashboard', label: 'My Dashboard', icon: 'dashboard' },
+            { id: 'stud-mini', label: 'Mini Project', icon: 'folder_copy' },
+            { id: 'stud-major', label: 'Major Project', icon: 'layers' },
+            { id: 'stud-project', label: 'My Project & Team', icon: 'assignment' },
+            { id: 'stud-diary', label: 'Project Diary', icon: 'edit_calendar' },
+            { id: 'stud-marks', label: 'My Marks & Plagiarism', icon: 'grade' },
+            { id: 'stud-skill', label: 'Skill Lab Preferences', icon: 'science' },
+            { id: 'stud-certs', label: 'My Certificates', icon: 'verified' }
+          ]
+        },
+        skill_lab: {
+          label: 'Skill Lab Coordinator',
+          userName: 'Prof. Meera Nayak',
+          userInitials: 'MN',
+          userSubtitle: 'Skill Lab Coordinator',
+          nav: [
+            { id: 'sl-dashboard', label: 'Skill Lab Dashboard', icon: 'dashboard' },
+            { id: 'sl-courses', label: 'Skill Courses', icon: 'menu_book' },
+            { id: 'sl-providers', label: 'External Providers', icon: 'handshake' },
+            { id: 'sl-allocation', label: 'Student Allocation', icon: 'how_to_reg' },
+            { id: 'sl-attendance', label: 'Attendance & Marks', icon: 'fact_check' },
+            { id: 'sl-certs', label: 'Certificate Verification', icon: 'verified' },
+            { id: 'sl-freeze', label: 'Freeze & Unfreeze', icon: 'lock' }
+          ]
+        },
+        exam: {
+          label: 'Examination Section',
+          userName: 'Dr. Harish Shetty',
+          userInitials: 'HS',
+          userSubtitle: 'Controller of Examinations',
+          nav: [
+            { id: 'exam-plagiarism', label: 'Plagiarism Verification', icon: 'plagiarism' },
+            { id: 'exam-examiners', label: 'Examiner Allocation', icon: 'supervisor_account' },
+            { id: 'exam-results', label: 'Final Results (200→100)', icon: 'calculate' },
+            { id: 'exam-repeat', label: 'Repeat Examinations', icon: 'replay' }
+          ]
+        },
+        external: {
+          label: 'External Examiner',
+          userName: 'Dr. Arvind Menon',
+          userInitials: 'AM',
+          userSubtitle: 'NITK Surathkal · External',
+          nav: [
+            { id: 'ext-groups', label: 'Assigned Groups Only', icon: 'assignment_ind' },
+            { id: 'ext-eval', label: 'Report & Viva Evaluation', icon: 'rate_review' }
+          ]
+        },
+        hod: {
+          label: 'HOD Portal',
+          userName: 'Dr. Sudha Shenoy',
+          userInitials: 'SS',
+          userSubtitle: 'HOD · Computer Science',
+          nav: [
+            { id: 'hod-overview', label: 'Departmental Overview', icon: 'analytics' },
+            { id: 'hod-guides', label: 'Guide-wise Allocation', icon: 'groups' },
+            { id: 'hod-reports', label: 'Completion & Publications', icon: 'summarize' }
+          ]
+        }
+      };
+
+      const SKILL_PREF_STORAGE_KEY = 'sahyadri_skill_prefs_v1';
+      const SKILL_COURSES_CATALOG = [
+        { code: 'SKL-201', name: 'Cloud Infrastructure & DevOps', provider: 'AWS Academy', credits: 2, duration: '8 Weeks', seatsTotal: 60, seatsFilled: 48, tag: 'Cloud', desc: 'Hands-on EC2, Docker, CI/CD pipelines, and Kubernetes basics.' },
+        { code: 'SKL-204', name: 'Applied Generative AI & RAG', provider: 'Infosys Springboard', credits: 2, duration: '8 Weeks', seatsTotal: 60, seatsFilled: 52, tag: 'AI / ML', desc: 'Prompt engineering, vector stores, and building production RAG apps.' },
+        { code: 'SKL-209', name: 'Cybersecurity & SOC Operations', provider: 'Palo Alto Academy', credits: 2, duration: '6 Weeks', seatsTotal: 45, seatsFilled: 29, tag: 'Security', desc: 'Threat detection, SIEM dashboards, and incident response labs.' },
+        { code: 'SKL-212', name: 'Full-Stack Microservices', provider: 'Oracle Academy', credits: 2, duration: '8 Weeks', seatsTotal: 50, seatsFilled: 31, tag: 'Web Eng', desc: 'REST APIs, container orchestration, and automated testing.' }
+      ];
+
+      function loadSkillPrefs() {
+        try {
+          const raw = localStorage.getItem(SKILL_PREF_STORAGE_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return ['SKL-201', 'SKL-204', 'SKL-209'];
+      }
+
+      function saveSkillPrefs() {
+        try {
+          localStorage.setItem(SKILL_PREF_STORAGE_KEY, JSON.stringify(state.skillPrefs));
+        } catch (e) {}
+      }
+
+      const TEAM_STORAGE_KEY = 'sahyadri_team_members_v1';
+      const DEFAULT_TEAM_MEMBERS = [
+        { usn: '4SF23CS042', name: 'Ananya Shetty', role: 'Team Lead', cgpa: 8.9 },
+        { usn: '4SF23CS061', name: 'Meghna Kamath', role: 'Member', cgpa: 8.4 }
+      ];
+      const AVAILABLE_STUDENTS = [
+        { usn: '4SF23CS015', name: 'Aarav Rao', cgpa: 8.6 },
+        { usn: '4SF23CS028', name: 'Karthik Nair', cgpa: 7.9 },
+        { usn: '4SF23CS033', name: 'Meera Kulkarni', cgpa: 8.8 },
+        { usn: '4SF23CS054', name: 'Rohan Bhat', cgpa: 8.2 },
+        { usn: '4SF23CS072', name: 'Sneha Pai', cgpa: 9.1 }
+      ];
+
+      function loadTeamMembers() {
+        try {
+          const raw = localStorage.getItem(TEAM_STORAGE_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return DEFAULT_TEAM_MEMBERS.slice();
+      }
+
+      function saveTeamMembers() {
+        try {
+          localStorage.setItem(TEAM_STORAGE_KEY, JSON.stringify(state.teamMembers));
+        } catch (e) {}
+      }
+
+      const DIARY_STORAGE_KEY = 'sahyadri_project_diary_reports_v1';
+      const DEFAULT_DIARY_REPORTS = [
+        {
+          id: 'PD-01',
+          meetingNo: 1,
+          groupCode: 'GRP-CSE-014',
+          studentName: 'Ananya Shetty (4SF23CS042)',
+          date: '2026-09-02',
+          day: 'Wednesday',
+          time: '10:30 AM',
+          points: '1. Finalized project problem statement: Edge AI Traffic Signal Optimization.\n2. Completed literature survey of 12 IEEE/Springer papers.\n3. Defined dataset requirements and edge hardware (Jetson Nano / Raspberry Pi 5).',
+          status: 'Signed',
+          guideName: 'Dr. Kavitha Rao',
+          guideSignedDate: '2026-09-03'
+        },
+        {
+          id: 'PD-02',
+          meetingNo: 2,
+          groupCode: 'GRP-CSE-014',
+          studentName: 'Ananya Shetty (4SF23CS042)',
+          date: '2026-09-09',
+          day: 'Wednesday',
+          time: '11:00 AM',
+          points: '1. Completed system architecture diagram and block-level data flow.\n2. Evaluated YOLOv8n quantized model baseline on sample traffic footage.\n3. Action item: Implement emergency vehicle siren/visual priority module before Meeting 03.',
+          status: 'Submitted',
+          guideName: '',
+          guideSignedDate: ''
+        }
+      ];
+
+      function loadDiaryReports() {
+        try {
+          const raw = localStorage.getItem(DIARY_STORAGE_KEY);
+          if (raw) return JSON.parse(raw);
+        } catch (e) {}
+        return DEFAULT_DIARY_REPORTS.slice();
+      }
+
+      function saveDiaryReports() {
+        try {
+          localStorage.setItem(DIARY_STORAGE_KEY, JSON.stringify(state.diaryReports));
+        } catch (e) {}
+      }
+
+      function padMeetingNo(n) {
+        return String(n).padStart(2, '0');
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function getDayFromDate(dateStr) {
+        if (!dateStr) return '';
+        const d = new Date(dateStr + 'T00:00:00');
+        if (isNaN(d.getTime())) return '';
+        return ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][d.getDay()];
+      }
+
+      function renderSahyadriDiaryTemplate(report, options) {
+        const opts = options || {};
+        const editable = Boolean(opts.editable);
+        const showGuideSignBtn = Boolean(opts.showGuideSignBtn);
+        const noStr = padMeetingNo(report.meetingNo);
+        const shieldSvg = '<svg width="56" height="48" viewBox="0 0 64 56" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+          '<path d="M12 4 L52 4 L52 26 C52 40 32 50 32 50 C32 50 12 40 12 26 Z" fill="#1F5E3B" stroke="#B55A2A" stroke-width="2.5"/>' +
+          '<text x="32" y="33" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="26" font-weight="bold">S</text>' +
+          '<rect x="8" y="36" width="48" height="10" rx="2" fill="#B55A2A"/>' +
+          '<text x="32" y="44" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="7" font-weight="bold" letter-spacing="0.5">SAHYADRI</text>' +
+          '</svg>';
+
+        const dateField = editable
+          ? '<input id="pd-date" type="date" value="' + escapeHtml(report.date) + '" class="border-b border-black bg-transparent px-1 py-0.5 text-sm font-normal focus:outline-none">'
+          : '<span class="font-normal">' + escapeHtml(report.date || '____________') + '</span>';
+
+        const dayField = editable
+          ? '<input id="pd-day" type="text" value="' + escapeHtml(report.day) + '" placeholder="Day" class="border-b border-black bg-transparent px-1 py-0.5 text-sm font-normal w-32 focus:outline-none">'
+          : '<span class="font-normal">' + escapeHtml(report.day || '____________') + '</span>';
+
+        const timeField = editable
+          ? '<input id="pd-time" type="text" value="' + escapeHtml(report.time) + '" placeholder="e.g. 10:30 AM" class="border-b border-black bg-transparent px-1 py-0.5 text-sm font-normal w-28 focus:outline-none">'
+          : '<span class="font-normal">' + escapeHtml(report.time || '____________') + '</span>';
+
+        const pointsArea = editable
+          ? '<textarea id="pd-points" rows="11" placeholder="Write key discussion points, tasks completed, feedback received, and action items for next week..." class="w-full p-4 text-sm leading-relaxed border-0 focus:outline-none focus:ring-0 resize-y min-h-[280px]">' + escapeHtml(report.points) + '</textarea>'
+          : '<div class="p-5 text-sm leading-relaxed whitespace-pre-wrap min-h-[280px] text-slate-900">' + (escapeHtml(report.points) || '<span class="text-slate-400 italic">No discussion points recorded.</span>') + '</div>';
+
+        const sigContent = report.status === 'Signed'
+          ? '<div class="text-right text-sm font-semibold text-emerald-800 italic">' + escapeHtml(report.guideName || 'Dr. Kavitha Rao') + '</div>' +
+            '<div class="text-right text-xs text-slate-600">Signed on: ' + escapeHtml(report.guideSignedDate) + '</div>'
+          : '<div class="h-6"></div>';
+
+        return '<div id="printable-diary-sheet" class="bg-white border-2 border-black p-6 md:p-10 max-w-3xl mx-auto shadow-sm text-black font-sans">' +
+          '<div class="flex items-center justify-center gap-3 pb-4">' +
+            shieldSvg +
+            '<div class="text-center leading-tight">' +
+              '<div class="text-2xl font-bold tracking-wide text-[#173B65]">SAHYADRI</div>' +
+              '<div class="text-[11px] font-semibold tracking-wide text-[#173B65]">COLLEGE OF ENGINEERING &amp; MANAGEMENT</div>' +
+              '<div class="text-[10px] font-semibold text-[#173B65]">An Autonomous Institution</div>' +
+              '<div class="text-[11px] font-bold text-[#173B65]">MANGALURU</div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="text-center mt-2 mb-6">' +
+            '<div class="text-base font-bold tracking-wide uppercase">PROJECT WORK ACTIVITIES</div>' +
+            '<div class="text-sm font-bold tracking-wide mt-2 uppercase">MEETING NO: ' + noStr + '</div>' +
+            '<div class="text-xs text-slate-600 mt-1">Project Diary ' + noStr + ' &middot; ' + escapeHtml(report.groupCode) + ' &middot; ' + escapeHtml(report.studentName) + '</div>' +
+          '</div>' +
+          '<div class="flex flex-wrap items-center justify-between gap-4 text-sm font-bold mb-4 px-1">' +
+            '<div>DATE: ' + dateField + '</div>' +
+            '<div>DAY: ' + dayField + '</div>' +
+            '<div>TIME: ' + timeField + '</div>' +
+          '</div>' +
+          '<div class="border border-black">' +
+            '<div class="border-b border-black py-2 text-center text-xs font-bold tracking-wider uppercase bg-slate-50">KEY DISCUSSION POINTS</div>' +
+            pointsArea +
+          '</div>' +
+          '<div class="mt-10 flex justify-end">' +
+            '<div class="w-60 text-center">' +
+              sigContent +
+              '<div class="border-t-2 border-black pt-1.5 text-sm font-bold">Guide Signature with Date</div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="mt-8 pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 print:hidden">' +
+            '<button type="button" id="pd-back-btn" class="px-3.5 py-2 rounded-sm border border-outline-variant text-sm font-medium hover:bg-slate-50">&larr; Back to List</button>' +
+            '<div class="flex flex-wrap gap-2">' +
+              '<button type="button" onclick="window.print()" class="px-3.5 py-2 rounded-sm border border-outline-variant text-sm font-medium hover:bg-slate-50">Print Template</button>' +
+              (editable
+                ? '<button type="button" id="pd-submit-guide-btn" class="px-4 py-2 rounded-sm bg-primary text-on-primary text-sm font-semibold hover:opacity-95">Submit Project Diary ' + noStr + ' to Guide</button>'
+                : '') +
+              (showGuideSignBtn && report.status !== 'Signed'
+                ? '<button type="button" id="pd-guide-sign-btn" data-id="' + escapeHtml(report.id) + '" class="px-4 py-2 rounded-sm bg-success text-white text-sm font-semibold">Sign &amp; Approve as Guide</button>'
+                : '') +
+            '</div>' +
+          '</div>' +
+        '</div>';
+      }
+
+      let state = {
+        role: 'student',
+        route: 'stud-activities',
+        wizardStep: 1,
+        extReportSubmitted: false,
+        topicStatus19: 'Pending Review',
+        slCertStatus: 'Pending',
+        guideDiarySigned: false,
+        studDiarySaved: false,
+        studPrefSaved: false,
+        miniFinalAttempt: 1,
+        majorTeamMode: 'continue',
+        majorGuideMode: 'continue',
+        majorTopicMode: 'continue',
+        diaryReports: loadDiaryReports(),
+        diaryMode: 'list',
+        selectedDiaryId: null,
+        teamMembers: loadTeamMembers(),
+        groupFrozen: false,
+        skillPrefs: loadSkillPrefs(),
+        skillFilter: 'All'
+      };
+
+      function badge(variant, text) {
+        const styles = {
+          success: 'bg-success-container text-on-success-container',
+          warning: 'bg-warning-container text-on-warning-container',
+          error: 'bg-error-container text-on-error-container',
+          status: 'bg-neutral-container text-on-neutral-container'
+        };
+        return '<span data-component-id="badge-' + variant + '" data-component-type="badge" data-component-variant="' + variant + '" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full ' + (styles[variant] || styles.status) + '"><span class="font-label text-label-sm" data-design-text-token="label-sm">' + text + '</span></span>';
+      }
+
+      function pageHeader(roleLabel, title, actionHtml) {
+        return '' +
+          '<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">' +
+            '<div class="flex flex-col gap-1">' +
+              '<nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-on-surface-variant">' +
+                '<span class="font-label text-label-sm" data-design-text-token="label-sm">Sahyadri ERP</span>' +
+                '<span class="material-symbols-outlined text-[14px]" aria-hidden="true">chevron_right</span>' +
+                '<span class="font-label text-label-sm" data-design-text-token="label-sm">' + roleLabel + '</span>' +
+                '<span class="material-symbols-outlined text-[14px]" aria-hidden="true">chevron_right</span>' +
+                '<span class="font-label text-label-sm text-primary" data-design-text-token="label-sm">' + title + '</span>' +
+              '</nav>' +
+              '<h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">' + title + '</h1>' +
+            '</div>' +
+            (actionHtml ? '<div class="flex items-center gap-3">' + actionHtml + '</div>' : '') +
+          '</div>';
+      }
+
+      function kpiCard(label, value, sub, icon) {
+        return '' +
+          '<article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface border border-outline-variant rounded p-4 shadow-sm flex flex-col justify-between gap-3">' +
+            '<header class="flex items-start justify-between gap-2">' +
+              '<span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">' + label + '</span>' +
+              '<span class="w-8 h-8 rounded-sm bg-primary-container text-on-primary-container inline-flex items-center justify-center shrink-0">' +
+                '<span class="material-symbols-outlined text-[18px]" aria-hidden="true">' + icon + '</span>' +
+              '</span>' +
+            '</header>' +
+            '<div class="flex items-center justify-between gap-2">' +
+              '<span class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">' + value + '</span>' +
+              '<span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">' + sub + '</span>' +
+            '</div>' +
+          '</article>';
+      }
+
+      function renderView(routeId) {
+        const roleCfg = ROLES[state.role];
+        const navItem = roleCfg.nav.find(function (n) { return n.id === routeId; }) || roleCfg.nav[0];
+        const title = navItem.label;
+
+        if (routeId === 'coord-dashboard') {
+          return pageHeader(roleCfg.label, 'Project Management Overview', '<button data-go="coord-groups" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary hover:bg-secondary font-label text-label-lg">Create Project Group</button>') +
+            '<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">' +
+              kpiCard('Total Project Groups', '186', 'Minor: 94 · Major: 92', 'groups') +
+              kpiCard('Total Students', '724', '98.4% allocated', 'person') +
+              kpiCard('Active / Completed', '142 / 44', '76% active', 'task_alt') +
+              kpiCard('Pending Reviews & Docs', '28 / 19', '11 awaiting approval', 'pending_actions') +
+            '</section>' +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant flex items-center justify-between">' +
+                '<h2 class="font-headline text-headline-md text-on-surface">Pending Coordinator Approvals &amp; Upcoming Reviews</h2>' +
+                '<button data-go="coord-topics" class="nav-jump font-label text-label-sm text-secondary hover:underline">Open Topic Queue</button>' +
+              '</div>' +
+              '<div class="overflow-x-auto"><table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container uppercase tracking-wider font-label text-label-sm">Group ID</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container uppercase tracking-wider font-label text-label-sm">Project Title</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container uppercase tracking-wider font-label text-label-sm">Faculty Guide</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container uppercase tracking-wider font-label text-label-sm">Status</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-014</td><td class="px-4 py-3 text-body-md">Edge AI Traffic Signal Optimization</td><td class="px-4 py-3 text-body-md">Dr. Kavitha Rao</td><td class="px-4 py-3">' + badge('success', 'Approved') + '</td></tr>' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-019</td><td class="px-4 py-3 text-body-md">Automated Kannada OCR for Manuscripts</td><td class="px-4 py-3 text-body-md">Prof. Sandeep Bhat</td><td class="px-4 py-3">' + badge('warning', 'Pending Review') + '</td></tr>' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-AIML-007</td><td class="px-4 py-3 text-body-md">Crop Disease Detection Using Drone Imagery</td><td class="px-4 py-3 text-body-md">Dr. Nisha Hegde</td><td class="px-4 py-3">' + badge('warning', 'Scheduled') + '</td></tr>' +
+              '</tbody></table></div>' +
+            '</section>';
+        }
+
+        if (routeId === 'coord-groups') {
+          const steps = ['1. Academic Details', '2. Group Info', '3. Student Allocation', '4. Guide Allocation', '5. Review & Confirm'];
+          const stepPills = steps.map(function (s, idx) {
+            const active = (idx + 1) === state.wizardStep;
+            return '<button type="button" data-wstep="' + (idx + 1) + '" class="wstep-btn text-left px-3 py-2 rounded-sm font-label text-label-sm ' + (active ? 'bg-primary-container text-on-primary-container' : 'bg-surface-container text-on-neutral-container') + '">' + s + '</button>';
+          }).join('');
+          const stepBody = state.wizardStep === 1
+            ? '<div class="grid grid-cols-1 md:grid-cols-3 gap-4"><label class="flex flex-col gap-1"><span class="font-label text-label-sm">Academic Year</span><select class="px-3 py-2 rounded-sm border border-outline-variant"><option>2026–2027</option></select></label><label class="flex flex-col gap-1"><span class="font-label text-label-sm">Department</span><select class="px-3 py-2 rounded-sm border border-outline-variant"><option>CSE</option><option>ISE</option></select></label><label class="flex flex-col gap-1"><span class="font-label text-label-sm">Project Type</span><select class="px-3 py-2 rounded-sm border border-outline-variant"><option>Major Project (Sem 7)</option><option>Minor Project (Sem 5)</option></select></label></div>'
+            : state.wizardStep === 2
+            ? '<div class="grid grid-cols-1 md:grid-cols-2 gap-4"><label class="flex flex-col gap-1"><span class="font-label text-label-sm">Group ID</span><input type="text" value="GRP-CSE-2026-048" readonly class="px-3 py-2 rounded-sm bg-surface-container border border-outline-variant font-mono text-mono-sm text-primary"></label><label class="flex flex-col gap-1"><span class="font-label text-label-sm">Project Title</span><input type="text" value="Ambulance Priority Corridor Using Edge Vision" class="px-3 py-2 rounded-sm border border-outline-variant"></label></div>'
+            : state.wizardStep === 3
+            ? '<div class="flex flex-col gap-2"><span class="font-body text-body-sm text-on-surface-variant">Duplicate membership check active: 4SF23CS089 is already in GRP-CSE-014 and locked.</span><div class="grid grid-cols-1 md:grid-cols-2 gap-3"><div class="p-3 rounded-sm border border-primary bg-primary-container/30 flex justify-between"><span>Ananya Shetty (4SF23CS042)</span>' + badge('success', 'Selected') + '</div><div class="p-3 rounded-sm border border-outline-variant bg-surface-container-low flex justify-between"><span>Rohan Alva (4SF23CS089)</span>' + badge('error', 'In GRP-CSE-014') + '</div></div></div>'
+            : state.wizardStep === 4
+            ? '<label class="flex flex-col gap-1 max-w-md"><span class="font-label text-label-sm">Assign Faculty Guide</span><select class="px-3 py-2 rounded-sm border border-outline-variant"><option>Dr. Kavitha Rao · CSE (3/5 groups)</option><option>Prof. Sandeep Bhat · CSE (2/5 groups)</option></select></label>'
+            : '<div class="p-4 rounded-sm bg-success-container text-on-success-container font-label text-label-sm">Ready to create GRP-CSE-2026-048 with Dr. Kavitha Rao as Faculty Guide.</div>';
+
+          return pageHeader(roleCfg.label, title, '') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-6 py-4 border-b border-outline-variant flex items-center justify-between bg-surface-container-low">' +
+                '<h2 class="font-headline text-headline-md text-on-surface">5-Step Group Creation Wizard</h2>' +
+                '<span class="font-mono text-mono-sm text-primary">Step ' + state.wizardStep + ' of 5</span>' +
+              '</div>' +
+              '<div class="px-6 py-3 border-b border-outline-variant grid grid-cols-5 gap-2">' + stepPills + '</div>' +
+              '<div class="p-6">' + stepBody + '</div>' +
+              '<div class="px-6 py-4 border-t border-outline-variant bg-surface-container-low flex justify-between">' +
+                '<button id="w-prev" type="button" class="px-4 py-2 rounded-sm border border-outline-variant bg-surface text-primary font-label text-label-lg">Previous</button>' +
+                '<button id="w-next" type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary hover:bg-secondary font-label text-label-lg">' + (state.wizardStep === 5 ? 'Confirm &amp; Create' : 'Next Step') + '</button>' +
+              '</div>' +
+            '</section>';
+        }
+
+        if (routeId === 'coord-stages') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Save Stage Config</button>') +
+            '<section class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-4">' +
+              '<p class="font-body text-body-sm text-on-surface-variant">Maximum marks are configurable per programme and academic scheme (never hardcoded).</p>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Stage Name</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Applicable Programme</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Max Marks</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Lock Status</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3">First Presentation</td><td class="px-4 py-3">B.E. CSE (2022 Scheme)</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">5</td><td class="px-4 py-3">' + badge('status', 'Locked') + '</td></tr>' +
+                '<tr><td class="px-4 py-3">Second Presentation</td><td class="px-4 py-3">B.E. CSE (2022 Scheme)</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">5</td><td class="px-4 py-3">' + badge('success', 'Open') + '</td></tr>' +
+                '<tr><td class="px-4 py-3">Third Presentation</td><td class="px-4 py-3">B.E. CSE (2022 Scheme)</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">10</td><td class="px-4 py-3">' + badge('warning', 'Scheduled') + '</td></tr>' +
+                '<tr><td class="px-4 py-3">Final Submission</td><td class="px-4 py-3">B.E. CSE (2022 Scheme)</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">30</td><td class="px-4 py-3">' + badge('warning', 'Scheduled') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'guide-attendance') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Save Attendance &amp; Marks</button>') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant flex justify-between items-center">' +
+                '<span class="font-title text-title-md text-on-surface">GRP-CSE-014 · Review 2 (Max Marks: 5)</span>' +
+                '<span class="font-body text-body-sm text-on-surface-variant">Absent is stored separately from zero (0) marks</span>' +
+              '</div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">USN</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Student Name</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Status</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Marks (/5)</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">4SF23CS042</td><td class="px-4 py-3">Ananya Shetty</td><td class="px-4 py-3">' + badge('success', 'Present') + '</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">4.5</td></tr>' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">4SF23CS061</td><td class="px-4 py-3">Meghna Kamath</td><td class="px-4 py-3">' + badge('error', 'Absent (Not 0)') + '</td><td class="px-4 py-3 font-mono text-mono-sm text-on-surface-variant">—</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'exam-plagiarism') {
+          return pageHeader(roleCfg.label, title, '') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant flex justify-between items-center">' +
+                '<span class="font-title text-title-md text-on-surface">Submitted Reports &amp; Similarity Queue</span>' +
+                '<span class="font-body text-body-sm text-on-surface-variant">Fine info is display-only until payment rules are approved</span>' +
+              '</div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Group</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Attempt</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Similarity %</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Decision</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-014</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">1</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">8%</td><td class="px-4 py-3">' + badge('success', 'Accepted') + '</td></tr>' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-ECE-008</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">2</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">24%</td><td class="px-4 py-3">' + badge('error', 'Resubmission Required') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'exam-results') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Export Results</button>') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant flex justify-between items-center">' +
+                '<span class="font-title text-title-md text-on-surface">Final Result Sheet (Out of 200 → Converted to 100)</span>' +
+                '<span class="font-body text-body-sm text-on-surface-variant">Rounding rule: Configurable (Pending confirmation)</span>' +
+              '</div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">USN</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Student</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Total (/200)</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Final (/100)</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Result</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">4SF23CS042</td><td class="px-4 py-3">Ananya Shetty</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">176</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">88.0</td><td class="px-4 py-3">' + badge('success', 'Pass') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'coord-topics') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary hover:bg-secondary font-label text-label-lg">Export Topic Log</button>') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant flex items-center justify-between">' +
+                '<span class="font-title text-title-md text-on-surface">Topic Submission &amp; Approval Queue</span>' +
+                '<span class="font-body text-body-sm text-on-surface-variant">Coordinator comments are logged to group history</span>' +
+              '</div>' +
+              '<div class="overflow-x-auto"><table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Group ID</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Proposed Topic</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Domain</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Status</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Decision</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-019</td><td class="px-4 py-3">Automated Kannada OCR for Palm-Leaf Manuscripts</td><td class="px-4 py-3">Computer Vision</td><td class="px-4 py-3">' + badge(state.topicStatus19 === 'Approved' ? 'success' : state.topicStatus19 === 'Rejected' ? 'error' : 'warning', state.topicStatus19) + '</td><td class="px-4 py-3 flex gap-2"><button type="button" data-tact="Approved" class="topic-act-btn px-2.5 py-1 rounded-sm bg-success-container text-on-success-container font-label text-label-sm">Approve</button><button type="button" data-tact="Changes Requested" class="topic-act-btn px-2.5 py-1 rounded-sm bg-warning-container text-on-warning-container font-label text-label-sm">Request Changes</button><button type="button" data-tact="Rejected" class="topic-act-btn px-2.5 py-1 rounded-sm bg-error-container text-on-error-container font-label text-label-sm">Reject</button></td></tr>' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-014</td><td class="px-4 py-3">Edge AI Traffic Signal Optimization</td><td class="px-4 py-3">Embedded AI</td><td class="px-4 py-3">' + badge('success', 'Approved') + '</td><td class="px-4 py-3 font-body text-body-sm text-on-surface-variant">Finalized</td></tr>' +
+              '</tbody></table></div>' +
+            '</section>';
+        }
+
+        if (routeId === 'coord-reviews') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary hover:bg-secondary font-label text-label-lg">Schedule Review</button>') +
+            '<section class="bg-surface border border-outline-variant rounded p-5 shadow-sm grid grid-cols-1 md:grid-cols-3 gap-4">' +
+              '<label class="flex flex-col gap-1"><span class="font-label text-label-sm">Review Stage</span><select class="px-3 py-2 rounded-sm border border-outline-variant"><option>Second Presentation (5 Marks)</option><option>Third Presentation (10 Marks)</option></select></label>' +
+              '<label class="flex flex-col gap-1"><span class="font-label text-label-sm">Panel Members</span><input type="text" value="Dr. Kavitha Rao, Prof. Sandeep Bhat" class="px-3 py-2 rounded-sm border border-outline-variant"></label>' +
+              '<label class="flex flex-col gap-1"><span class="font-label text-label-sm">Date &amp; Venue</span><input type="text" value="24 Oct 2026 · Seminar Hall B" class="px-3 py-2 rounded-sm border border-outline-variant"></label>' +
+            '</section>' +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant"><span class="font-title text-title-md text-on-surface">Scheduled &amp; Completed Reviews</span></div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Review</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Panel</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Groups</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Status</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3">First Presentation</td><td class="px-4 py-3">Panel A (CSE)</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">32 / 32</td><td class="px-4 py-3">' + badge('success', 'Completed') + '</td></tr>' +
+                '<tr><td class="px-4 py-3">Second Presentation</td><td class="px-4 py-3">Panel B (CSE)</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">18 / 32</td><td class="px-4 py-3">' + badge('warning', 'In Progress') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'coord-docs') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary hover:bg-secondary font-label text-label-lg">Upload Document</button>') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant flex items-center justify-between">' +
+                '<span class="font-title text-title-md text-on-surface">Private Academic Document Repository</span>' +
+                '<span class="font-body text-body-sm text-on-surface-variant">Deleting a document does not remove marks or academic records</span>' +
+              '</div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Category</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">File Name</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Version</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Access</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3">Abstract</td><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-014_Abstract.pdf</td><td class="px-4 py-3 font-mono text-mono-sm">v2.1</td><td class="px-4 py-3">' + badge('status', 'Private · Role Scoped') + '</td></tr>' +
+                '<tr><td class="px-4 py-3">Final Report</td><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-014_DraftReport.pdf</td><td class="px-4 py-3 font-mono text-mono-sm">v1.0</td><td class="px-4 py-3">' + badge('status', 'Private · Role Scoped') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'guide-groups') {
+          return pageHeader(roleCfg.label, title, '<button data-go="guide-attendance" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary hover:bg-secondary font-label text-label-lg">Enter Review Marks</button>') +
+            '<section class="grid grid-cols-1 sm:grid-cols-3 gap-4">' +
+              kpiCard('Assigned Groups', '4', 'Sem 5 &amp; Sem 7', 'groups') +
+              kpiCard('Pending Diaries', '3', 'Awaiting sign-off', 'edit_calendar') +
+              kpiCard('Reports Ready', '2', 'For plagiarism check', 'upload_file') +
+            '</section>' +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant"><span class="font-title text-title-md text-on-surface">My Assigned Project Groups</span></div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Group ID</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Project Title</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Members</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Stage</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-014</td><td class="px-4 py-3">Edge AI Traffic Signal Optimization</td><td class="px-4 py-3 font-mono text-mono-sm">4 Students</td><td class="px-4 py-3">' + badge('success', 'Review 2 Open') + '</td></tr>' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-022</td><td class="px-4 py-3">Smart Campus Energy Metering</td><td class="px-4 py-3 font-mono text-mono-sm">4 Students</td><td class="px-4 py-3">' + badge('warning', 'Diary Pending') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'coord-diaries') {
+          const total = state.diaryReports.length;
+          const signed = state.diaryReports.filter(function (r) { return r.status === 'Signed'; }).length;
+          const pending = total - signed;
+          if (state.diaryMode === 'view' && state.selectedDiaryId) {
+            const rep = state.diaryReports.find(function (r) { return r.id === state.selectedDiaryId; });
+            if (rep) {
+              return pageHeader(roleCfg.label, 'Project Diary ' + padMeetingNo(rep.meetingNo) + ' — Coordinator View', badge(rep.status === 'Signed' ? 'success' : 'warning', rep.status)) +
+                renderSahyadriDiaryTemplate(rep, { editable: false, showGuideSignBtn: false });
+            }
+          }
+          return pageHeader(roleCfg.label, 'Project Diary Reports (All Submissions)', badge('status', total + ' Reports Created')) +
+            '<section class="grid grid-cols-1 md:grid-cols-3 gap-4">' +
+              kpiCard('Total Reports Created', String(total), 'Across project groups', 'menu_book') +
+              kpiCard('Submitted / Pending Sign', String(pending), 'Awaiting guide signature', 'pending_actions') +
+              kpiCard('Signed by Guide', String(signed), 'Verified meeting logs', 'verified') +
+            '</section>' +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Diary / Meeting No</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Group &amp; Student</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Date / Day / Time</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Content Preview</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Status</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Action</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+              state.diaryReports.map(function (r) {
+                const stBadge = r.status === 'Signed' ? badge('success', 'Guide Signed') : badge('warning', 'Submitted to Guide');
+                return '<tr>' +
+                  '<td class="px-4 py-3 font-mono text-mono-sm text-primary">Project Diary ' + padMeetingNo(r.meetingNo) + '</td>' +
+                  '<td class="px-4 py-3 text-body-sm"><strong>' + escapeHtml(r.groupCode) + '</strong><div class="text-xs text-on-surface-variant">' + escapeHtml(r.studentName) + '</div></td>' +
+                  '<td class="px-4 py-3 text-body-sm">' + escapeHtml(r.date) + ' · ' + escapeHtml(r.day) + '<div class="text-xs text-on-surface-variant">' + escapeHtml(r.time) + '</div></td>' +
+                  '<td class="px-4 py-3 text-body-sm max-w-xs truncate">' + escapeHtml(r.points) + '</td>' +
+                  '<td class="px-4 py-3">' + stBadge + '</td>' +
+                  '<td class="px-4 py-3"><button type="button" data-open-diary="' + escapeHtml(r.id) + '" class="pd-open-btn px-3 py-1 rounded-sm border border-outline-variant font-label text-label-sm hover:bg-surface-container">View Full Report</button></td>' +
+                '</tr>';
+              }).join('') +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'guide-diary') {
+          if (state.diaryMode === 'view' && state.selectedDiaryId) {
+            const rep = state.diaryReports.find(function (r) { return r.id === state.selectedDiaryId; });
+            if (rep) {
+              return pageHeader(roleCfg.label, 'Review Project Diary ' + padMeetingNo(rep.meetingNo), badge(rep.status === 'Signed' ? 'success' : 'warning', rep.status)) +
+                renderSahyadriDiaryTemplate(rep, { editable: false, showGuideSignBtn: true });
+            }
+          }
+          return pageHeader(roleCfg.label, 'Topics & Project Diary Reports', badge('status', state.diaryReports.length + ' Submitted')) +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant flex items-center justify-between">' +
+                '<h2 class="font-headline text-headline-md text-on-surface">GRP-CSE-014 · Submitted Meeting Reports</h2>' +
+                '<span class="text-xs text-on-surface-variant">Click Open Report to inspect the official Sahyadri template and sign</span>' +
+              '</div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Diary</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Date &amp; Time</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Summary</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Status</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Action</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+              state.diaryReports.map(function (r) {
+                return '<tr>' +
+                  '<td class="px-4 py-3 font-mono text-mono-sm text-primary">Project Diary ' + padMeetingNo(r.meetingNo) + '</td>' +
+                  '<td class="px-4 py-3 text-body-sm">' + escapeHtml(r.date) + ' (' + escapeHtml(r.day) + ') · ' + escapeHtml(r.time) + '</td>' +
+                  '<td class="px-4 py-3 text-body-sm max-w-xs truncate">' + escapeHtml(r.points) + '</td>' +
+                  '<td class="px-4 py-3">' + (r.status === 'Signed' ? badge('success', 'Signed ' + r.guideSignedDate) : badge('warning', 'Awaiting Signature')) + '</td>' +
+                  '<td class="px-4 py-3"><button type="button" data-open-diary="' + escapeHtml(r.id) + '" class="pd-open-btn px-3 py-1 rounded-sm bg-primary text-on-primary font-label text-label-sm">' + (r.status === 'Signed' ? 'View Sheet' : 'Open &amp; Sign') + '</button></td>' +
+                '</tr>';
+              }).join('') +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'guide-docs') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Submit to Plagiarism Queue</button>') +
+            '<section class="bg-surface border border-outline-variant rounded p-6 shadow-sm flex flex-col gap-4">' +
+              '<h2 class="font-headline text-headline-md text-on-surface">Upload Project Report for Plagiarism Verification</h2>' +
+              '<p class="font-body text-body-sm text-on-surface-variant">Uploaded reports are private to the Faculty Guide, Project Coordinator, and Examination Section.</p>' +
+              '<div class="grid grid-cols-1 md:grid-cols-2 gap-4">' +
+                '<label class="flex flex-col gap-1"><span class="font-label text-label-sm">Select Group</span><select class="px-3 py-2 rounded-sm border border-outline-variant"><option>GRP-CSE-014 · Edge AI Traffic Signal Optimization</option><option>GRP-CSE-022 · Smart Campus Energy Metering</option></select></label>' +
+                '<label class="flex flex-col gap-1"><span class="font-label text-label-sm">Report File (PDF)</span><input type="text" value="GRP-CSE-014_FinalReport_v1.pdf" readonly class="px-3 py-2 rounded-sm bg-surface-container border border-outline-variant font-mono text-mono-sm"></label>' +
+              '</div>' +
+            '</section>';
+        }
+
+        if (routeId === 'stud-dashboard') {
+          return pageHeader(roleCfg.label, title, '<button data-go="stud-diary" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Submit Weekly Diary</button>') +
+            '<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">' +
+              kpiCard('Project Group', 'GRP-CSE-014', 'Major Project · Sem 7', 'groups') +
+              kpiCard('Review Marks', '18.5 / 20', 'Stages 1–3 complete', 'grade') +
+              kpiCard('Skill Lab Course', 'SKL-201', 'Cloud &amp; DevOps', 'science') +
+              kpiCard('Plagiarism Status', '8%', 'Accepted (Attempt 1)', 'plagiarism') +
+            '</section>' +
+            '<section class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-3">' +
+              '<h2 class="font-headline text-headline-md text-on-surface">Recent Activity Timeline</h2>' +
+              '<div class="p-3 rounded-sm border border-outline-variant flex justify-between"><span>Second Presentation marks published by Dr. Kavitha Rao</span><span class="font-mono text-mono-sm text-on-surface-variant">14 Oct 2026</span></div>' +
+              '<div class="p-3 rounded-sm border border-outline-variant flex justify-between"><span>Skill Lab SKL-201 attendance updated (92%)</span><span class="font-mono text-mono-sm text-on-surface-variant">12 Oct 2026</span></div>' +
+            '</section>';
+        }
+
+        if (routeId === 'stud-activities') {
+          return pageHeader(roleCfg.label, 'Select Academic Activity', badge('status', 'AY 2026–27 · Sem 7 CSE')) +
+            '<p class="font-body text-body-md text-on-surface-variant">Direct Student Portal entry (no login required in prototype). Select an activity below to open its workflow dashboard.</p>' +
+            '<section class="grid grid-cols-1 md:grid-cols-3 gap-6">' +
+              '<div class="bg-surface border border-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-3 hover:border-secondary transition-colors">' +
+                '<div class="w-11 h-11 rounded bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined">folder_copy</span></div>' +
+                '<h2 class="font-headline text-headline-md text-on-surface">Mini Project</h2>' +
+                '<p class="font-body text-body-sm text-on-surface-variant flex-1">Team formation (1–4), branch CGPA eligibility, faculty preferences, 3 problem statements, separate Synopsis &amp; PPT uploads, Phase 1/2 marks, and 4-attempt PDF report.</p>' +
+                '<div class="flex items-center justify-between pt-2">' + badge('success', 'Active') +
+                '<button type="button" data-go="stud-mini" class="nav-jump px-3 py-1.5 rounded-sm bg-primary text-on-primary font-label text-label-sm">Open Mini Project →</button></div>' +
+              '</div>' +
+              '<div class="bg-surface border border-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-3 hover:border-secondary transition-colors">' +
+                '<div class="w-11 h-11 rounded bg-success-container text-on-success-container flex items-center justify-center"><span class="material-symbols-outlined">layers</span></div>' +
+                '<h2 class="font-headline text-headline-md text-on-surface">Major Project</h2>' +
+                '<p class="font-body text-body-sm text-on-surface-variant flex-1">Continue previous Mini Project team, guide, or topic (Option A) or start fresh (Option B). Includes diary, reviews, publications, plagiarism verification, and final exam.</p>' +
+                '<div class="flex items-center justify-between pt-2">' + badge('warning', 'Setup Choices') +
+                '<button type="button" data-go="stud-major" class="nav-jump px-3 py-1.5 rounded-sm bg-primary text-on-primary font-label text-label-sm">Open Major Project →</button></div>' +
+              '</div>' +
+              '<div class="bg-surface border border-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-3 hover:border-secondary transition-colors">' +
+                '<div class="w-11 h-11 rounded bg-warning-container text-on-warning-container flex items-center justify-center"><span class="material-symbols-outlined">science</span></div>' +
+                '<h2 class="font-headline text-headline-md text-on-surface">Skill Lab</h2>' +
+                '<p class="font-body text-body-sm text-on-surface-variant flex-1">Browse skill_course catalog, provider details, submit ordered preferences, view seat allocation, attendance, marks (≥50 grade card rule), and certificates.</p>' +
+                '<div class="flex items-center justify-between pt-2">' + badge('success', 'SKL-201 Enrolled') +
+                '<button type="button" data-go="stud-skill" class="nav-jump px-3 py-1.5 rounded-sm bg-primary text-on-primary font-label text-label-sm">Open Skill Lab →</button></div>' +
+              '</div>' +
+            '</section>';
+        }
+
+        if (routeId === 'stud-mini') {
+          return pageHeader(roleCfg.label, 'Mini Project Workflow', badge('status', 'GRP-MINI-CSE-08')) +
+            '<section class="grid grid-cols-1 md:grid-cols-3 gap-4">' +
+              kpiCard('Team Size', '2 / 4', 'Min 1 · Max 4 (branch rule)', 'groups') +
+              kpiCard('Problem Statements', '3 / 3', 'Dual Guide + Coord approval', 'lightbulb') +
+              kpiCard('Final PDF Attempts', state.miniFinalAttempt + ' / 4', 'Latest version active', 'picture_as_pdf') +
+            '</section>' +
+            '<section class="grid grid-cols-1 md:grid-cols-2 gap-4">' +
+              '<div class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-2">' +
+                '<h2 class="font-headline text-headline-md text-on-surface">Phase 1 — Synopsis Submission</h2>' +
+                '<p class="font-body text-body-sm text-on-surface-variant">Separate section from Presentation PPT. Supports upload, preview, feedback, and resubmission.</p>' +
+                '<div class="flex items-center justify-between pt-2">' + badge('success', 'Synopsis_v1.pdf · Approved') +
+                '<button type="button" onclick="alert(\'Synopsis upload dialog (prototype)\')" class="px-3 py-1.5 rounded-sm border border-outline-variant font-label text-label-sm">Upload New Version</button></div>' +
+              '</div>' +
+              '<div class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-2">' +
+                '<h2 class="font-headline text-headline-md text-on-surface">Phase 1 — Presentation PPT</h2>' +
+                '<p class="font-body text-body-sm text-on-surface-variant">Separate section from Synopsis. Track status and evaluator comments independently.</p>' +
+                '<div class="flex items-center justify-between pt-2">' + badge('warning', 'PPT_v1.pptx · Pending Review') +
+                '<button type="button" onclick="alert(\'PPT upload dialog (prototype)\')" class="px-3 py-1.5 rounded-sm border border-outline-variant font-label text-label-sm">Upload New Version</button></div>' +
+              '</div>' +
+            '</section>' +
+            '<section class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-3">' +
+              '<div class="flex items-center justify-between"><h2 class="font-headline text-headline-md text-on-surface">Final Report PDF Version History (Max 4 Attempts)</h2>' +
+              '<button id="mini-upload-attempt" type="button" class="px-3 py-1.5 rounded-sm bg-primary text-on-primary font-label text-label-sm">Upload Attempt ' + Math.min(state.miniFinalAttempt + 1, 4) + '</button></div>' +
+              '<p class="font-body text-body-sm text-on-surface-variant">Every previous version is kept internally; the latest version is marked active for group members, guide, coordinator, and HOD. Removing a file never removes marks.</p>' +
+              '<div class="p-3 rounded-sm border border-outline-variant flex justify-between items-center"><span class="font-mono text-mono-sm">Mini_Final_Report_Attempt_' + state.miniFinalAttempt + '.pdf</span>' + badge('success', 'Active · Attempt ' + state.miniFinalAttempt + ' of 4') + '</div>' +
+            '</section>';
+        }
+
+        if (routeId === 'stud-major') {
+          return pageHeader(roleCfg.label, 'Major Project — Continuity & Setup', badge('status', 'Independent Record')) +
+            '<section class="grid grid-cols-1 md:grid-cols-3 gap-4">' +
+              '<div class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-3">' +
+                '<h2 class="font-headline text-headline-md text-on-surface">1. Team Selection</h2>' +
+                '<label class="flex items-center gap-2 text-body-sm"><input type="radio" name="majTeam" value="continue" ' + (state.majorTeamMode === 'continue' ? 'checked' : '') + ' class="maj-opt"> Option A: Continue Previous Mini Team</label>' +
+                '<label class="flex items-center gap-2 text-body-sm"><input type="radio" name="majTeam" value="new" ' + (state.majorTeamMode === 'new' ? 'checked' : '') + ' class="maj-opt"> Option B: Create New Team</label>' +
+                '<div class="text-xs text-on-surface-variant">Links <code>previousGroupId</code> while keeping Mini &amp; Major memberships independent.</div>' +
+              '</div>' +
+              '<div class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-3">' +
+                '<h2 class="font-headline text-headline-md text-on-surface">2. Guide Selection</h2>' +
+                '<label class="flex items-center gap-2 text-body-sm"><input type="radio" name="majGuide" value="continue" ' + (state.majorGuideMode === 'continue' ? 'checked' : '') + ' class="maj-opt"> Option A: Continue Previous Guide</label>' +
+                '<label class="flex items-center gap-2 text-body-sm"><input type="radio" name="majGuide" value="new" ' + (state.majorGuideMode === 'new' ? 'checked' : '') + ' class="maj-opt"> Option B: Request Different Guide</label>' +
+                '<div class="text-xs text-on-surface-variant">Final allocation controlled by Project Coordinator.</div>' +
+              '</div>' +
+              '<div class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-3">' +
+                '<h2 class="font-headline text-headline-md text-on-surface">3. Topic Selection</h2>' +
+                '<label class="flex items-center gap-2 text-body-sm"><input type="radio" name="majTopic" value="continue" ' + (state.majorTopicMode === 'continue' ? 'checked' : '') + ' class="maj-opt"> Option A: Continue Mini Project Topic</label>' +
+                '<label class="flex items-center gap-2 text-body-sm"><input type="radio" name="majTopic" value="new" ' + (state.majorTopicMode === 'new' ? 'checked' : '') + ' class="maj-opt"> Option B: Submit New Topic</label>' +
+                '<div class="text-xs text-on-surface-variant">Requires Guide &amp; Coordinator approval (no auto-approval).</div>' +
+              '</div>' +
+            '</section>' +
+            '<section class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex justify-between items-center">' +
+              '<div class="text-body-sm text-on-surface-variant">Current Major Project record: <strong class="text-on-surface">GRP-CSE-014</strong> · Plagiarism cleared (no fees/fines policy).</div>' +
+              '<button type="button" data-go="stud-project" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-sm">View Active Project →</button>' +
+            '</section>';
+        }
+
+        if (routeId === 'stud-project') {
+          const currentUsns = state.teamMembers.map(function (m) { return m.usn; });
+          const candidates = AVAILABLE_STUDENTS.filter(function (s) { return currentUsns.indexOf(s.usn) === -1; });
+          const atMax = state.teamMembers.length >= 4;
+          const canEdit = !state.groupFrozen;
+
+          return pageHeader(roleCfg.label, title, badge(state.groupFrozen ? 'error' : 'success', state.groupFrozen ? 'Group Frozen' : 'Members Editable (' + state.teamMembers.length + '/4)')) +
+            '<section class="bg-surface border border-outline-variant rounded p-6 shadow-sm flex flex-col gap-4">' +
+              '<div class="flex items-center justify-between border-b border-outline-variant pb-3">' +
+                '<div><span class="font-mono text-mono-sm text-primary">GRP-CSE-014</span><h2 class="font-headline text-headline-md text-on-surface">Edge AI Traffic Signal Optimization</h2></div>' +
+                badge('success', 'Topic Approved') +
+              '</div>' +
+              '<p class="font-body text-body-md text-on-surface">Real-time adaptive traffic signal controller using quantized vision models on edge nodes to prioritize emergency vehicles.</p>' +
+              '<div class="text-body-sm text-on-surface-variant">Faculty Guide: <strong class="text-on-surface">Dr. Kavitha Rao</strong> &middot; Group Size: <strong class="text-on-surface">' + state.teamMembers.length + ' / 4</strong> (Min 1, Max 4)</div>' +
+              (canEdit
+                ? '<div class="flex flex-wrap items-end gap-3 p-4 rounded-sm bg-surface-container-low border border-outline-variant">' +
+                    '<label class="flex flex-col gap-1 flex-1 min-w-[220px]">' +
+                      '<span class="font-label text-label-sm text-on-surface">Add Student to Team</span>' +
+                      '<select id="team-add-select" class="px-3 py-2 rounded-sm border border-outline-variant bg-surface text-sm" ' + (atMax || !candidates.length ? 'disabled' : '') + '>' +
+                        (candidates.length
+                          ? candidates.map(function (c) { return '<option value="' + escapeHtml(c.usn) + '">' + escapeHtml(c.usn) + ' — ' + escapeHtml(c.name) + ' (CGPA ' + c.cgpa + ')</option>'; }).join('')
+                          : '<option value="">No eligible students left</option>') +
+                      '</select>' +
+                    '</label>' +
+                    '<button id="team-add-btn" type="button" ' + (atMax || !candidates.length ? 'disabled' : '') + ' class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-sm disabled:opacity-50">+ Add Student</button>' +
+                    (atMax ? '<span class="text-xs text-error font-medium">Maximum group size (4) reached. Remove a member to add another.</span>' : '') +
+                  '</div>'
+                : '<div class="p-3 rounded-sm bg-error-container text-on-error-container text-sm">This group is frozen. Only Project Coordinator can modify membership.</div>') +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">USN</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Member Name</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">CGPA</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Role</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Action</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+              state.teamMembers.map(function (m) {
+                const isLead = m.role === 'Team Lead';
+                return '<tr>' +
+                  '<td class="px-4 py-3 font-mono text-mono-sm text-primary">' + escapeHtml(m.usn) + '</td>' +
+                  '<td class="px-4 py-3">' + escapeHtml(m.name) + '</td>' +
+                  '<td class="px-4 py-3 font-mono text-mono-sm">' + (m.cgpa ? m.cgpa : '—') + '</td>' +
+                  '<td class="px-4 py-3">' + badge(isLead ? 'success' : 'status', escapeHtml(m.role)) + '</td>' +
+                  '<td class="px-4 py-3">' +
+                    (canEdit && !isLead && state.teamMembers.length > 1
+                      ? '<button type="button" data-remove-usn="' + escapeHtml(m.usn) + '" class="team-remove-btn px-3 py-1 rounded-sm bg-error-container text-on-error-container font-label text-label-sm hover:opacity-90">Remove</button>'
+                      : '<span class="text-xs text-on-surface-variant">' + (isLead ? 'Team Lead' : 'Locked') + '</span>') +
+                  '</td>' +
+                '</tr>';
+              }).join('') +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'stud-diary') {
+          if (state.diaryMode === 'new') {
+            const nextNo = state.diaryReports.length ? Math.max.apply(null, state.diaryReports.map(function (r) { return r.meetingNo; })) + 1 : 1;
+            const today = new Date().toISOString().slice(0, 10);
+            const draft = {
+              id: 'DRAFT',
+              meetingNo: nextNo,
+              groupCode: 'GRP-CSE-014',
+              studentName: 'Ananya Shetty (4SF23CS042)',
+              date: today,
+              day: getDayFromDate(today),
+              time: '10:30 AM',
+              points: '',
+              status: 'Draft',
+              guideName: '',
+              guideSignedDate: ''
+            };
+            return pageHeader(roleCfg.label, 'New Meeting Report — Project Diary ' + padMeetingNo(nextNo), badge('status', 'Official Template')) +
+              renderSahyadriDiaryTemplate(draft, { editable: true, showGuideSignBtn: false });
+          }
+
+          if (state.diaryMode === 'view' && state.selectedDiaryId) {
+            const rep = state.diaryReports.find(function (r) { return r.id === state.selectedDiaryId; });
+            if (rep) {
+              return pageHeader(roleCfg.label, 'Project Diary ' + padMeetingNo(rep.meetingNo), badge(rep.status === 'Signed' ? 'success' : 'warning', rep.status)) +
+                renderSahyadriDiaryTemplate(rep, { editable: false, showGuideSignBtn: false });
+            }
+          }
+
+          return pageHeader(
+            roleCfg.label,
+            'Project Diary (Weekly Meeting Reports)',
+            '<button id="pd-new-btn" type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg inline-flex items-center gap-1.5">+ New Meeting Report</button>'
+          ) +
+          '<section class="grid grid-cols-1 md:grid-cols-3 gap-4">' +
+            kpiCard('Total Diaries Created', String(state.diaryReports.length), 'Project Diary 01 – ' + padMeetingNo(state.diaryReports.length), 'menu_book') +
+            kpiCard('Signed by Guide', String(state.diaryReports.filter(function (r) { return r.status === 'Signed'; }).length), 'Verified with date', 'verified') +
+            kpiCard('Awaiting Signature', String(state.diaryReports.filter(function (r) { return r.status !== 'Signed'; }).length), 'Submitted to Dr. Kavitha Rao', 'schedule') +
+          '</section>' +
+          '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+            '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+              '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Project Diary</th>' +
+              '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Date</th>' +
+              '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Day / Time</th>' +
+              '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Key Discussion Points</th>' +
+              '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Status</th>' +
+              '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Action</th>' +
+            '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+            state.diaryReports.map(function (r) {
+              return '<tr>' +
+                '<td class="px-4 py-3 font-mono text-mono-sm text-primary">Project Diary ' + padMeetingNo(r.meetingNo) + '</td>' +
+                '<td class="px-4 py-3 text-body-sm">' + escapeHtml(r.date) + '</td>' +
+                '<td class="px-4 py-3 text-body-sm">' + escapeHtml(r.day) + ' · ' + escapeHtml(r.time) + '</td>' +
+                '<td class="px-4 py-3 text-body-sm max-w-xs truncate">' + escapeHtml(r.points) + '</td>' +
+                '<td class="px-4 py-3">' + (r.status === 'Signed' ? badge('success', 'Guide Signed') : badge('warning', 'Submitted to Guide')) + '</td>' +
+                '<td class="px-4 py-3"><button type="button" data-open-diary="' + escapeHtml(r.id) + '" class="pd-open-btn px-3 py-1 rounded-sm border border-outline-variant font-label text-label-sm hover:bg-surface-container">View / Print</button></td>' +
+              '</tr>';
+            }).join('') +
+            '</tbody></table>' +
+          '</section>';
+        }
+
+        if (routeId === 'stud-marks') {
+          return pageHeader(roleCfg.label, title, '') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant flex justify-between items-center">' +
+                '<span class="font-title text-title-md text-on-surface">Stage Marks &amp; Plagiarism Status</span>' +
+                '<span class="font-body text-body-sm text-on-surface-variant">No payments, fees, or plagiarism fines are collected in Sahyadri ERP</span>' +
+              '</div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Stage</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Max Marks</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Awarded</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Status</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3">First Presentation</td><td class="px-4 py-3 font-mono text-mono-sm">5</td><td class="px-4 py-3 font-mono text-mono-sm">4.5</td><td class="px-4 py-3">' + badge('success', 'Published') + '</td></tr>' +
+                '<tr><td class="px-4 py-3">Second Presentation</td><td class="px-4 py-3 font-mono text-mono-sm">5</td><td class="px-4 py-3 font-mono text-mono-sm">4.5</td><td class="px-4 py-3">' + badge('success', 'Published') + '</td></tr>' +
+                '<tr><td class="px-4 py-3">Third Presentation</td><td class="px-4 py-3 font-mono text-mono-sm">10</td><td class="px-4 py-3 font-mono text-mono-sm">9.5</td><td class="px-4 py-3">' + badge('success', 'Published') + '</td></tr>' +
+                '<tr><td class="px-4 py-3">Plagiarism Check (Attempt 1 · 8%)</td><td class="px-4 py-3 font-mono text-mono-sm">—</td><td class="px-4 py-3 font-mono text-mono-sm">Accepted</td><td class="px-4 py-3">' + badge('success', 'Cleared') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'stud-skill') {
+          const tags = ['All', 'Cloud', 'AI / ML', 'Security', 'Web Eng'];
+          const filtered = SKILL_COURSES_CATALOG.filter(function (c) {
+            return state.skillFilter === 'All' || c.tag === state.skillFilter;
+          });
+
+          return '<div class="rounded-xl bg-gradient-to-r from-teal-700 via-teal-600 to-emerald-600 text-white p-6 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">' +
+              '<div>' +
+                '<div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/15 text-[11px] font-semibold uppercase tracking-wider mb-2">' +
+                  '<span class="material-symbols-outlined text-[14px]">science</span> Skill Lab Studio' +
+                '</div>' +
+                '<h1 class="text-2xl font-bold tracking-tight">Hands-On Skill Courses &amp; Seat Preferences</h1>' +
+                '<p class="text-sm text-teal-50 mt-1">Allocation Rule: <strong>Coordinator Confirmed (Never exceeds seats)</strong> &middot; Grade Card Rule: <strong>Marks &ge; 50 shown</strong></p>' +
+              '</div>' +
+              '<div class="flex items-center gap-3 bg-white/10 border border-white/20 rounded-lg px-4 py-3 shrink-0">' +
+                '<div><div class="text-[11px] text-teal-100 uppercase">Current Status</div><div class="text-sm font-bold">' + (state.studPrefSaved ? 'Preferences Submitted' : 'Open Until 20 Oct') + '</div></div>' +
+                '<span class="material-symbols-outlined text-[28px] text-emerald-200">' + (state.studPrefSaved ? 'check_circle' : 'schedule') + '</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="flex flex-wrap items-center gap-2">' +
+              tags.map(function (t) {
+                const active = state.skillFilter === t;
+                return '<button type="button" data-skill-tag="' + t + '" class="skill-tag-btn px-3.5 py-1.5 rounded-full text-xs font-semibold border transition ' +
+                  (active ? 'bg-teal-700 text-white border-teal-700' : 'bg-white text-slate-700 border-slate-200 hover:border-teal-400') + '">' + t + '</button>';
+              }).join('') +
+            '</div>' +
+            '<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">' +
+              '<div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-4">' +
+                filtered.map(function (c) {
+                  const pct = Math.round((c.seatsFilled / c.seatsTotal) * 100);
+                  const rankIdx = state.skillPrefs.indexOf(c.code);
+                  const inQueue = rankIdx !== -1;
+                  return '<div class="bg-white border ' + (inQueue ? 'border-teal-500 ring-1 ring-teal-200' : 'border-slate-200') + ' rounded-xl p-5 flex flex-col gap-3 shadow-sm">' +
+                    '<div class="flex items-start justify-between gap-2">' +
+                      '<div><span class="font-mono text-xs font-semibold text-teal-700 bg-teal-50 px-2 py-0.5 rounded">' + c.code + '</span> <span class="text-[11px] font-medium text-slate-500 ml-1">' + c.tag + '</span></div>' +
+                      (inQueue ? '<span class="px-2 py-0.5 rounded-full bg-teal-700 text-white text-[11px] font-bold">#' + (rankIdx + 1) + '</span>' : '') +
+                    '</div>' +
+                    '<div><h3 class="text-base font-bold text-slate-900">' + escapeHtml(c.name) + '</h3><p class="text-xs text-slate-500 mt-0.5">' + escapeHtml(c.provider) + ' &middot; ' + c.duration + ' &middot; ' + c.credits + ' Credits</p></div>' +
+                    '<p class="text-xs text-slate-600 flex-1">' + escapeHtml(c.desc) + '</p>' +
+                    '<div>' +
+                      '<div class="flex justify-between text-[11px] text-slate-500 mb-1"><span>Seats filled</span><span class="font-mono font-semibold text-slate-700">' + c.seatsFilled + ' / ' + c.seatsTotal + '</span></div>' +
+                      '<div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden"><div class="h-full bg-teal-600 rounded-full" style="width:' + pct + '%"></div></div>' +
+                    '</div>' +
+                    '<div class="pt-1">' +
+                      (inQueue
+                        ? '<button type="button" data-skill-remove="' + c.code + '" class="skill-rem-btn w-full py-2 rounded-lg border border-red-200 text-red-600 text-xs font-semibold hover:bg-red-50">Remove from Queue</button>'
+                        : '<button type="button" data-skill-add="' + c.code + '" class="skill-add-btn w-full py-2 rounded-lg bg-teal-700 text-white text-xs font-semibold hover:bg-teal-800">+ Add to Preferences</button>') +
+                    '</div>' +
+                  '</div>';
+                }).join('') +
+              '</div>' +
+              '<aside class="bg-white border border-teal-200 rounded-xl p-5 shadow-sm flex flex-col gap-4 h-fit">' +
+                '<div class="flex items-center justify-between border-b border-slate-100 pb-3">' +
+                  '<div><h2 class="text-base font-bold text-slate-900">My Preference Order</h2><p class="text-xs text-slate-500">Top choice has highest priority</p></div>' +
+                  '<span class="px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-800 text-xs font-bold">' + state.skillPrefs.length + ' Selected</span>' +
+                '</div>' +
+                (state.skillPrefs.length
+                  ? '<div class="flex flex-col gap-2">' +
+                      state.skillPrefs.map(function (code, idx) {
+                        const crs = SKILL_COURSES_CATALOG.find(function (c) { return c.code === code; });
+                        if (!crs) return '';
+                        return '<div class="p-3 rounded-lg bg-teal-50/60 border border-teal-100 flex items-center justify-between gap-2">' +
+                          '<div class="min-w-0">' +
+                            '<div class="text-xs font-bold text-teal-800">#' + (idx + 1) + ' &middot; ' + crs.code + '</div>' +
+                            '<div class="text-xs text-slate-700 truncate">' + escapeHtml(crs.name) + '</div>' +
+                          '</div>' +
+                          '<div class="flex items-center gap-1 shrink-0">' +
+                            '<button type="button" data-skill-move="' + code + '" data-dir="-1" ' + (idx === 0 ? 'disabled' : '') + ' class="skill-move-btn px-1.5 py-1 rounded border border-slate-200 bg-white text-xs disabled:opacity-30">&uarr;</button>' +
+                            '<button type="button" data-skill-move="' + code + '" data-dir="1" ' + (idx === state.skillPrefs.length - 1 ? 'disabled' : '') + ' class="skill-move-btn px-1.5 py-1 rounded border border-slate-200 bg-white text-xs disabled:opacity-30">&darr;</button>' +
+                            '<button type="button" data-skill-remove="' + code + '" class="skill-rem-btn px-1.5 py-1 rounded border border-red-200 bg-white text-red-600 text-xs">&times;</button>' +
+                          '</div>' +
+                        '</div>';
+                      }).join('') +
+                    '</div>'
+                  : '<div class="p-6 text-center border border-dashed border-slate-300 rounded-lg text-xs text-slate-500">No courses selected yet. Click <strong>+ Add to Preferences</strong> on any course card.</div>') +
+                '<button id="stud-save-pref" type="button" ' + (state.skillPrefs.length === 0 ? 'disabled' : '') + ' class="w-full py-2.5 rounded-lg bg-teal-700 hover:bg-teal-800 disabled:opacity-40 text-white text-sm font-semibold">Submit Ordered Preferences</button>' +
+                '<div class="text-[11px] text-slate-500 leading-relaxed">Your submitted choices are sent to the Skill Lab Coordinator. Attendance (0–100) and Marks (0–100) appear here after allocation.</div>' +
+              '</aside>' +
+            '</div>';
+        }
+
+        if (routeId === 'stud-certs') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Upload Certificate</button>') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant flex justify-between items-center">' +
+                '<span class="font-title text-title-md text-on-surface">Uploaded Skill Lab Certificates</span>' +
+                '<span class="font-body text-body-sm text-on-surface-variant">Deleting a certificate does not delete related marks</span>' +
+              '</div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Skill Course</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Certificate File</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Verification Status</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">SKL-201 · Cloud &amp; DevOps</td><td class="px-4 py-3 font-mono text-mono-sm">4SF23CS042_AWS_Cert.pdf</td><td class="px-4 py-3">' + badge('success', 'Verified') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'sl-dashboard') {
+          return pageHeader(roleCfg.label, title, '<button data-go="sl-courses" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Manage Skill Courses</button>') +
+            '<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">' +
+              kpiCard('Total Skill Courses', '12', '8 external providers', 'menu_book') +
+              kpiCard('Enrolled Students', '684', '96% seat fill', 'how_to_reg') +
+              kpiCard('Waitlisted', '28', 'Across 3 courses', 'hourglass_top') +
+              kpiCard('Certificates Pending', '41', '192 verified', 'verified') +
+            '</section>' +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant"><span class="font-title text-title-md text-on-surface">Seat Utilization by Skill Course</span></div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Course Code</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Skill Course</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Enrolled / Cap</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Status</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">SKL-201</td><td class="px-4 py-3">Cloud Infrastructure &amp; DevOps</td><td class="px-4 py-3 font-mono text-mono-sm">60 / 60</td><td class="px-4 py-3">' + badge('success', 'Full') + '</td></tr>' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">SKL-204</td><td class="px-4 py-3">Applied Generative AI</td><td class="px-4 py-3 font-mono text-mono-sm">54 / 60</td><td class="px-4 py-3">' + badge('warning', 'Open') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'sl-courses') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Create Skill Course</button>') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant"><span class="font-title text-title-md text-on-surface">Configured Skill Courses (skill_course)</span></div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Code</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Course Name</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Provider</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Capacity</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">SKL-201</td><td class="px-4 py-3">Cloud Infrastructure &amp; DevOps</td><td class="px-4 py-3">AWS Academy</td><td class="px-4 py-3 font-mono text-mono-sm">60</td></tr>' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">SKL-204</td><td class="px-4 py-3">Applied Generative AI</td><td class="px-4 py-3">Infosys Springboard</td><td class="px-4 py-3 font-mono text-mono-sm">60</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'sl-providers') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Add Provider</button>') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Provider Name</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Contact</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Active Courses</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">MOU Status</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3">AWS Academy</td><td class="px-4 py-3 font-mono text-mono-sm">academy-support@aws.example</td><td class="px-4 py-3 font-mono text-mono-sm">3</td><td class="px-4 py-3">' + badge('success', 'Active') + '</td></tr>' +
+                '<tr><td class="px-4 py-3">Infosys Springboard</td><td class="px-4 py-3 font-mono text-mono-sm">campus@infosys.example</td><td class="px-4 py-3 font-mono text-mono-sm">4</td><td class="px-4 py-3">' + badge('success', 'Active') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'sl-allocation') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Run Allocation</button>') +
+            '<section class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-4">' +
+              '<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">' +
+                '<span class="font-title text-title-md text-on-surface">Preference-Based Allocation &amp; Waitlist</span>' +
+                '<label class="flex items-center gap-2"><span class="font-label text-label-sm text-on-surface-variant">Configurable Rule:</span><select class="px-3 py-1.5 rounded-sm border border-outline-variant font-label text-label-sm"><option>CGPA Merit (Configurable)</option><option>First-Come First-Served</option><option>Randomized Tie-Break</option></select></label>' +
+              '</div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">USN</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Student</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">1st Preference</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Allocation</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">4SF23CS042</td><td class="px-4 py-3">Ananya Shetty</td><td class="px-4 py-3 font-mono text-mono-sm">SKL-201</td><td class="px-4 py-3">' + badge('success', 'Allocated · SKL-201') + '</td></tr>' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">4SF23CS089</td><td class="px-4 py-3">Rohan Alva</td><td class="px-4 py-3 font-mono text-mono-sm">SKL-201</td><td class="px-4 py-3">' + badge('warning', 'Waitlist #4') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'sl-attendance') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Save Skill Lab Marks</button>') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant flex justify-between items-center">' +
+                '<span class="font-title text-title-md text-on-surface">SKL-201 · Bulk Attendance &amp; Marks (/100)</span>' +
+                '<span class="font-body text-body-sm text-on-surface-variant">Absent stored separately from 0</span>' +
+              '</div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">USN</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Student</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Attendance %</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Marks (/100)</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">4SF23CS042</td><td class="px-4 py-3">Ananya Shetty</td><td class="px-4 py-3 font-mono text-mono-sm">92%</td><td class="px-4 py-3 font-mono text-mono-sm">88</td></tr>' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">4SF23CS061</td><td class="px-4 py-3">Meghna Kamath</td><td class="px-4 py-3 font-mono text-mono-sm">Absent</td><td class="px-4 py-3 font-mono text-mono-sm text-on-surface-variant">—</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'sl-certs') {
+          return pageHeader(roleCfg.label, title, '') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant"><span class="font-title text-title-md text-on-surface">Certificate Verification Queue</span></div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">USN</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Course</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Status</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Action</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">4SF23CS061</td><td class="px-4 py-3">SKL-204 · Applied GenAI</td><td class="px-4 py-3">' + badge(state.slCertStatus === 'Verified' ? 'success' : state.slCertStatus === 'Rejected' ? 'error' : 'warning', state.slCertStatus) + '</td><td class="px-4 py-3 flex gap-2"><button type="button" data-cact="Verified" class="cert-act-btn px-2.5 py-1 rounded-sm bg-success-container text-on-success-container font-label text-label-sm">Approve</button><button type="button" data-cact="Rejected" class="cert-act-btn px-2.5 py-1 rounded-sm bg-error-container text-on-error-container font-label text-label-sm">Reject</button></td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'exam-examiners') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Assign Examiner</button>') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant"><span class="font-title text-title-md text-on-surface">External Examiner &amp; Panel Allocation</span></div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Examiner</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Institution</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Assigned Groups</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Exam Date</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3">Dr. Arvind Menon</td><td class="px-4 py-3">NITK Surathkal</td><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-014, GRP-CSE-019</td><td class="px-4 py-3 font-mono text-mono-sm">28 Oct 2026 · 10:00 AM</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'exam-repeat') {
+          return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Schedule Repeat Exam</button>') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant"><span class="font-title text-title-md text-on-surface">Repeat Examination History &amp; Scheduling</span></div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">USN</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Group</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Reason</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Status</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">4SF22CS104</td><td class="px-4 py-3 font-mono text-mono-sm">GRP-CSE-2025-031</td><td class="px-4 py-3">Absent in Final Viva</td><td class="px-4 py-3">' + badge('warning', 'Scheduled · 04 Nov 2026') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'ext-groups') {
+          return pageHeader(roleCfg.label, title, '<button data-go="ext-eval" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Open Evaluation</button>') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant flex justify-between items-center">' +
+                '<span class="font-title text-title-md text-on-surface">Groups Assigned to Dr. Arvind Menon</span>' +
+                '<span class="font-body text-body-sm text-on-surface-variant">Restricted to assigned groups only</span>' +
+              '</div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Group ID</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Project Title</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Report</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Viva Status</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-014</td><td class="px-4 py-3">Edge AI Traffic Signal Optimization</td><td class="px-4 py-3 font-mono text-mono-sm">8% Plagiarism (Cleared)</td><td class="px-4 py-3">' + badge(state.extReportSubmitted ? 'success' : 'warning', state.extReportSubmitted ? 'Viva Unlocked' : 'Viva Locked') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'ext-eval') {
+          return pageHeader(roleCfg.label, title, '') +
+            '<section class="bg-surface border border-outline-variant rounded p-6 shadow-sm flex flex-col gap-5">' +
+              '<div class="flex items-center justify-between border-b border-outline-variant pb-3">' +
+                '<div><h2 class="font-headline text-headline-md text-on-surface">GRP-CSE-014 · Edge AI Traffic Signal Optimization</h2><p class="font-body text-body-sm text-on-surface-variant">External Examiners only see assigned groups. Viva marks unlock after Report marks are submitted.</p></div>' +
+                badge(state.extReportSubmitted ? 'success' : 'warning', state.extReportSubmitted ? 'Report Submitted' : 'Viva Locked') +
+              '</div>' +
+              '<div class="grid grid-cols-1 md:grid-cols-2 gap-4">' +
+                '<div class="p-4 rounded-sm border border-outline-variant flex flex-col gap-3">' +
+                  '<span class="font-title text-title-md">1. Report Evaluation Headings</span>' +
+                  '<label class="flex flex-col gap-1"><span class="font-label text-label-sm">Problem &amp; Literature Review (/25)</span><input type="number" value="22" class="px-3 py-1.5 rounded-sm border border-outline-variant font-mono text-mono-sm"></label>' +
+                  '<button id="ext-submit-report" type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary hover:bg-secondary font-label text-label-sm">Submit Report Marks</button>' +
+                '</div>' +
+                '<div class="p-4 rounded-sm border border-outline-variant flex flex-col gap-3 ' + (state.extReportSubmitted ? '' : 'opacity-60') + '">' +
+                  '<span class="font-title text-title-md">2. Viva Evaluation</span>' +
+                  '<label class="flex flex-col gap-1"><span class="font-label text-label-sm">Viva Voce Marks (/25)</span><input type="number" ' + (state.extReportSubmitted ? '' : 'disabled') + ' value="23" class="px-3 py-1.5 rounded-sm border border-outline-variant font-mono text-mono-sm"></label>' +
+                  '<button type="button" ' + (state.extReportSubmitted ? '' : 'disabled') + ' class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-sm">Submit Final Evaluation</button>' +
+                '</div>' +
+              '</div>' +
+            '</section>';
+        }
+
+        if (routeId === 'sl-freeze') {
+          return pageHeader(roleCfg.label, title, '') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<div class="px-5 py-4 border-b border-outline-variant flex justify-between items-center">' +
+                '<span class="font-title text-title-md text-on-surface">Course Record Lock &amp; Audit History</span>' +
+              '</div>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Course</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Frozen By</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Freeze Date</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Status</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">SKL-198 · Industrial CAD</td><td class="px-4 py-3">Prof. Meera Nayak</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">10 Oct 2026</td><td class="px-4 py-3">' + badge('status', 'Frozen') + '</td></tr>' +
+                '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">SKL-201 · Cloud &amp; DevOps</td><td class="px-4 py-3">—</td><td class="px-4 py-3 font-mono text-mono-sm">—</td><td class="px-4 py-3">' + badge('success', 'Open') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'hod-overview') {
+          return pageHeader(roleCfg.label, title, '') +
+            '<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">' +
+              kpiCard('Dept Project Groups', '64', 'CSE · Sem 5 &amp; Sem 7', 'groups') +
+              kpiCard('Faculty Guides', '18', 'Avg 3.5 groups/guide', 'co_present') +
+              kpiCard('Completed Projects', '22', '14 Publications filed', 'task_alt') +
+              kpiCard('Skill Lab Completion', '94%', '312 students certified', 'science') +
+            '</section>';
+        }
+
+        if (routeId === 'hod-guides') {
+          return pageHeader(roleCfg.label, title, '') +
+            '<section class="bg-surface border border-outline-variant rounded p-5 shadow-sm">' +
+              '<h2 class="font-headline text-headline-md text-on-surface mb-3">Guide-Wise Project Allocation</h2>' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Faculty Guide</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Assigned Groups</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Completion Rate</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr><td class="px-4 py-3">Dr. Kavitha Rao</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">4</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">78%</td></tr>' +
+                '<tr><td class="px-4 py-3">Prof. Sandeep Bhat</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">3</td><td class="px-4 py-3 font-mono text-mono-sm tabular-nums">84%</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        return pageHeader(roleCfg.label, title, '<button type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Export Annual Summary</button>') +
+          '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+            '<div class="px-5 py-4 border-b border-outline-variant"><span class="font-title text-title-md text-on-surface">Semester-Wise Completion &amp; Publication Statistics</span></div>' +
+            '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+              '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Academic Cycle</th>' +
+              '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Total Groups</th>' +
+              '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Completed</th>' +
+              '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Publications</th>' +
+            '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+              '<tr><td class="px-4 py-3 font-mono text-mono-sm">2026–27 ODD</td><td class="px-4 py-3 font-mono text-mono-sm">64</td><td class="px-4 py-3 font-mono text-mono-sm">22</td><td class="px-4 py-3 font-mono text-mono-sm">14</td></tr>' +
+              '<tr><td class="px-4 py-3 font-mono text-mono-sm">2025–26 EVEN</td><td class="px-4 py-3 font-mono text-mono-sm">61</td><td class="px-4 py-3 font-mono text-mono-sm">61</td><td class="px-4 py-3 font-mono text-mono-sm">29</td></tr>' +
+            '</tbody></table>' +
+          '</section>';
+      }
+
+      function renderApp() {
+        const roleCfg = ROLES[state.role];
+        document.getElementById('sidebar-role-label').textContent = roleCfg.label;
+        document.getElementById('user-name').textContent = roleCfg.userName;
+        document.getElementById('user-initials').textContent = roleCfg.userInitials;
+        document.getElementById('user-subtitle').textContent = roleCfg.userSubtitle;
+
+        const navEl = document.getElementById('sidebar-nav');
+        navEl.innerHTML = roleCfg.nav.map(function (item) {
+          const isActive = item.id === state.route;
+          return '<button type="button" data-route="' + item.id + '" ' + (isActive ? 'aria-current="page"' : '') + ' class="nav-item w-full text-left flex items-center gap-3 px-3 py-2.5 rounded-sm transition-colors duration-state-change ' +
+            (isActive ? 'bg-secondary text-on-secondary' : 'text-on-primary/85 hover:bg-on-primary/10 hover:text-on-primary') + '">' +
+            '<span class="material-symbols-outlined text-[20px] shrink-0" aria-hidden="true">' + item.icon + '</span>' +
+            '<span class="sidebar-label font-label text-label-lg truncate" data-design-text-token="label-lg">' + item.label + '</span>' +
+          '</button>';
+        }).join('');
+
+        document.getElementById('erp-main-view').innerHTML = renderView(state.route);
+        bindViewEvents();
+        applyTableFilter();
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const toast = document.getElementById('erp-toast');
+        document.getElementById('toast-msg').textContent = msg;
+        toast.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { toast.hidden = true; }, 2600);
+      }
+
+      function openModal(title, bodyHtml, confirmMsg) {
+        const modal = document.getElementById('erp-modal');
+        document.getElementById('modal-title').textContent = title;
+        document.getElementById('modal-body').innerHTML = bodyHtml;
+        modal.hidden = false;
+        document.getElementById('modal-confirm').onclick = function () {
+          modal.hidden = true;
+          showToast(confirmMsg);
+        };
+      }
+
+      function applyTableFilter() {
+        const input = document.getElementById('global-search');
+        if (!input) return;
+        const q = input.value.trim().toLowerCase();
+        document.querySelectorAll('#erp-main-view tbody tr').forEach(function (tr) {
+          tr.hidden = q ? tr.textContent.toLowerCase().indexOf(q) === -1 : false;
+        });
+      }
+
+      function bindViewEvents() {
+        document.querySelectorAll('.nav-item').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.route = btn.getAttribute('data-route');
+            state.diaryMode = 'list';
+            state.selectedDiaryId = null;
+            window.location.hash = '#' + state.role + '/' + state.route;
+            renderApp();
+          });
+        });
+
+        document.querySelectorAll('.skill-tag-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.skillFilter = btn.getAttribute('data-skill-tag');
+            renderApp();
+          });
+        });
+
+        document.querySelectorAll('.skill-add-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const code = btn.getAttribute('data-skill-add');
+            if (state.skillPrefs.indexOf(code) === -1) {
+              state.skillPrefs.push(code);
+              state.studPrefSaved = false;
+              saveSkillPrefs();
+              renderApp();
+              showToast(code + ' added to your Skill Lab preferences.');
+            }
+          });
+        });
+
+        document.querySelectorAll('.skill-rem-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const code = btn.getAttribute('data-skill-remove');
+            state.skillPrefs = state.skillPrefs.filter(function (c) { return c !== code; });
+            state.studPrefSaved = false;
+            saveSkillPrefs();
+            renderApp();
+            showToast(code + ' removed from preferences.');
+          });
+        });
+
+        document.querySelectorAll('.skill-move-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const code = btn.getAttribute('data-skill-move');
+            const dir = Number(btn.getAttribute('data-dir'));
+            const idx = state.skillPrefs.indexOf(code);
+            const target = idx + dir;
+            if (idx === -1 || target < 0 || target >= state.skillPrefs.length) return;
+            const tmp = state.skillPrefs[idx];
+            state.skillPrefs[idx] = state.skillPrefs[target];
+            state.skillPrefs[target] = tmp;
+            state.studPrefSaved = false;
+            saveSkillPrefs();
+            renderApp();
+          });
+        });
+
+        const teamAddBtn = document.getElementById('team-add-btn');
+        if (teamAddBtn) teamAddBtn.addEventListener('click', function () {
+          if (state.groupFrozen) {
+            showToast('Group is frozen; cannot add members.');
+            return;
+          }
+          if (state.teamMembers.length >= 4) {
+            showToast('Maximum group size (4) reached.');
+            return;
+          }
+          const sel = document.getElementById('team-add-select');
+          if (!sel || !sel.value) return;
+          const student = AVAILABLE_STUDENTS.find(function (s) { return s.usn === sel.value; });
+          if (!student) return;
+          state.teamMembers.push({ usn: student.usn, name: student.name, role: 'Member', cgpa: student.cgpa });
+          saveTeamMembers();
+          renderApp();
+          showToast(student.name + ' (' + student.usn + ') added to GRP-CSE-014.');
+        });
+
+        document.querySelectorAll('.team-remove-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            if (state.groupFrozen) {
+              showToast('Group is frozen; cannot remove members.');
+              return;
+            }
+            if (state.teamMembers.length <= 1) {
+              showToast('Group must have at least 1 member.');
+              return;
+            }
+            const usn = btn.getAttribute('data-remove-usn');
+            const target = state.teamMembers.find(function (m) { return m.usn === usn; });
+            state.teamMembers = state.teamMembers.filter(function (m) { return m.usn !== usn; });
+            saveTeamMembers();
+            renderApp();
+            showToast((target ? target.name : usn) + ' removed from GRP-CSE-014.');
+          });
+        });
+
+        const pdNewBtn = document.getElementById('pd-new-btn');
+        if (pdNewBtn) pdNewBtn.addEventListener('click', function () {
+          state.diaryMode = 'new';
+          state.selectedDiaryId = null;
+          renderApp();
+        });
+
+        document.querySelectorAll('.pd-open-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.diaryMode = 'view';
+            state.selectedDiaryId = btn.getAttribute('data-open-diary');
+            renderApp();
+          });
+        });
+
+        const pdBackBtn = document.getElementById('pd-back-btn');
+        if (pdBackBtn) pdBackBtn.addEventListener('click', function () {
+          state.diaryMode = 'list';
+          state.selectedDiaryId = null;
+          renderApp();
+        });
+
+        const pdDateInput = document.getElementById('pd-date');
+        if (pdDateInput) pdDateInput.addEventListener('change', function () {
+          const dayEl = document.getElementById('pd-day');
+          if (dayEl) dayEl.value = getDayFromDate(pdDateInput.value);
+        });
+
+        const pdSubmitBtn = document.getElementById('pd-submit-guide-btn');
+        if (pdSubmitBtn) pdSubmitBtn.addEventListener('click', function () {
+          const dateVal = document.getElementById('pd-date').value;
+          const dayVal = document.getElementById('pd-day').value.trim();
+          const timeVal = document.getElementById('pd-time').value.trim();
+          const pointsVal = document.getElementById('pd-points').value.trim();
+          if (!dateVal || !pointsVal) {
+            showToast('Please enter the meeting Date and Key Discussion Points.');
+            return;
+          }
+          const nextNo = state.diaryReports.length ? Math.max.apply(null, state.diaryReports.map(function (r) { return r.meetingNo; })) + 1 : 1;
+          state.diaryReports.push({
+            id: 'PD-' + Date.now(),
+            meetingNo: nextNo,
+            groupCode: 'GRP-CSE-014',
+            studentName: 'Ananya Shetty (4SF23CS042)',
+            date: dateVal,
+            day: dayVal || getDayFromDate(dateVal),
+            time: timeVal || '10:30 AM',
+            points: pointsVal,
+            status: 'Submitted',
+            guideName: '',
+            guideSignedDate: ''
+          });
+          saveDiaryReports();
+          state.diaryMode = 'list';
+          renderApp();
+          showToast('Project Diary ' + padMeetingNo(nextNo) + ' submitted to Guide.');
+        });
+
+        const pdGuideSignBtn = document.getElementById('pd-guide-sign-btn');
+        if (pdGuideSignBtn) pdGuideSignBtn.addEventListener('click', function () {
+          const id = pdGuideSignBtn.getAttribute('data-id');
+          const rep = state.diaryReports.find(function (r) { return r.id === id; });
+          if (!rep) return;
+          rep.status = 'Signed';
+          rep.guideName = ROLES.guide.userName;
+          rep.guideSignedDate = new Date().toISOString().slice(0, 10);
+          saveDiaryReports();
+          renderApp();
+          showToast('Project Diary ' + padMeetingNo(rep.meetingNo) + ' signed and dated by Guide.');
+        });
+
+        document.querySelectorAll('.nav-jump').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.route = btn.getAttribute('data-go');
+            window.location.hash = '#' + state.role + '/' + state.route;
+            renderApp();
+          });
+        });
+
+        const miniUp = document.getElementById('mini-upload-attempt');
+        if (miniUp) miniUp.addEventListener('click', function () {
+          if (state.miniFinalAttempt >= 4) {
+            showToast('Maximum 4 final report attempts reached.');
+            return;
+          }
+          state.miniFinalAttempt++;
+          renderApp();
+          showToast('Uploaded Final Report Attempt ' + state.miniFinalAttempt + ' of 4 (previous versions preserved).');
+        });
+
+        document.querySelectorAll('.maj-opt').forEach(function (el) {
+          el.addEventListener('change', function () {
+            if (el.name === 'majTeam') state.majorTeamMode = el.value;
+            if (el.name === 'majGuide') state.majorGuideMode = el.value;
+            if (el.name === 'majTopic') state.majorTopicMode = el.value;
+            showToast('Major Project selection updated.');
+          });
+        });
+
+        document.querySelectorAll('.wstep-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.wizardStep = Number(btn.getAttribute('data-wstep'));
+            renderApp();
+          });
+        });
+
+        const wPrev = document.getElementById('w-prev');
+        const wNext = document.getElementById('w-next');
+        if (wPrev) wPrev.addEventListener('click', function () { if (state.wizardStep > 1) { state.wizardStep--; renderApp(); } });
+        if (wNext) wNext.addEventListener('click', function () {
+          if (state.wizardStep < 5) { state.wizardStep++; renderApp(); }
+          else { showToast('Project group GRP-CSE-2026-048 created and assigned to Dr. Kavitha Rao.'); }
+        });
+
+        const extBtn = document.getElementById('ext-submit-report');
+        if (extBtn) extBtn.addEventListener('click', function () {
+          state.extReportSubmitted = true;
+          renderApp();
+          showToast('Report marks submitted. Viva evaluation is now unlocked.');
+        });
+
+        document.querySelectorAll('.topic-act-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.topicStatus19 = btn.getAttribute('data-tact');
+            renderApp();
+            showToast('Topic status updated to ' + state.topicStatus19 + '.');
+          });
+        });
+
+        document.querySelectorAll('.cert-act-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            state.slCertStatus = btn.getAttribute('data-cact');
+            renderApp();
+            showToast('Certificate marked as ' + state.slCertStatus + '.');
+          });
+        });
+
+        const guideSignBtn = document.getElementById('guide-sign-diary');
+        if (guideSignBtn) guideSignBtn.addEventListener('click', function () {
+          state.guideDiarySigned = true;
+          renderApp();
+          showToast('Week 7 diary entry signed and logged.');
+        });
+
+        const studDiaryBtn = document.getElementById('stud-submit-diary');
+        if (studDiaryBtn) studDiaryBtn.addEventListener('click', function () {
+          state.studDiarySaved = true;
+          renderApp();
+          showToast('Week 8 progress entry submitted to Faculty Guide.');
+        });
+
+        const studPrefBtn = document.getElementById('stud-save-pref');
+        if (studPrefBtn) studPrefBtn.addEventListener('click', function () {
+          state.studPrefSaved = true;
+          renderApp();
+          showToast('Skill Lab preferences (1st, 2nd, 3rd) saved.');
+        });
+
+        document.querySelectorAll('#erp-main-view button[type="button"]').forEach(function (btn) {
+          if (btn.classList.contains('nav-jump') || btn.classList.contains('wstep-btn') || btn.classList.contains('topic-act-btn') || btn.classList.contains('cert-act-btn') || btn.id) return;
+          btn.addEventListener('click', function () {
+            const label = btn.textContent.trim();
+            if (/Create|Add|Schedule|Upload|Assign/i.test(label)) {
+              openModal(label,
+                '<label class="flex flex-col gap-1"><span class="font-label text-label-sm">Reference / Title</span><input type="text" placeholder="Enter details..." class="px-3 py-2 rounded-sm border border-outline-variant"></label>' +
+                '<label class="flex flex-col gap-1"><span class="font-label text-label-sm">Remarks / Notes</span><textarea rows="2" placeholder="Optional academic notes..." class="px-3 py-2 rounded-sm border border-outline-variant"></textarea></label>',
+                label + ' saved to Sahyadri ERP.'
+              );
+            } else {
+              showToast(label + ' completed.');
+            }
+          });
+        });
+      }
+
+      document.getElementById('global-search').addEventListener('input', applyTableFilter);
+
+      document.getElementById('notif-btn').addEventListener('click', function () {
+        const pop = document.getElementById('notif-popover');
+        pop.hidden = !pop.hidden;
+      });
+
+      document.getElementById('notif-clear').addEventListener('click', function () {
+        document.getElementById('notif-dot').hidden = true;
+        document.getElementById('notif-popover').hidden = true;
+        showToast('All notifications marked as read.');
+      });
+
+      document.getElementById('modal-close').addEventListener('click', function () { document.getElementById('erp-modal').hidden = true; });
+      document.getElementById('modal-cancel').addEventListener('click', function () { document.getElementById('erp-modal').hidden = true; });
+
+      document.getElementById('role-switcher').addEventListener('change', function (e) {
+        state.role = e.target.value;
+        state.route = ROLES[state.role].nav[0].id;
+        state.wizardStep = 1;
+        renderApp();
+      });
+
+      document.getElementById('sidebar-toggle').addEventListener('click', function () {
+        const sidebar = document.getElementById('erp-sidebar');
+        const isCollapsed = sidebar.classList.toggle('w-[72px]');
+        sidebar.classList.toggle('w-64', !isCollapsed);
+        document.querySelectorAll('.sidebar-label').forEach(function (el) { el.hidden = isCollapsed; });
+      });
+
+      renderApp();
+    })();
+  </script>
+
+
+</body></html>
