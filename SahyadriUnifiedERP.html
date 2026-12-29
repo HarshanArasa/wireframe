@@ -4,6 +4,9 @@
   <title>Sahyadri ERP — Projects &amp; Skill Lab Management System</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config" data-stitch-original-src="e8e27c721aa610ff===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+if (typeof document !== 'undefined' && !globalThis.tailwind) {
+  document.documentElement.classList.add('tw-fallback');
+}
 globalThis.tailwind = globalThis.tailwind || {};
 globalThis.tailwind.config = {
   darkMode: 'class',
@@ -111,6 +114,90 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
     }
     [hidden] { display: none !important; }
+    /* Offline / CDN-blocked fallback styles */
+    html.tw-fallback body { margin: 0; font-family: 'Lato', system-ui, -apple-system, sans-serif; background: #F8FAFC; color: #1E293B; }
+    html.tw-fallback *, html.tw-fallback *::before, html.tw-fallback *::after { box-sizing: border-box; }
+    html.tw-fallback .min-h-screen { min-height: 100vh; }
+    html.tw-fallback .flex { display: flex; }
+    html.tw-fallback .inline-flex { display: inline-flex; }
+    html.tw-fallback .flex-col { flex-direction: column; }
+    html.tw-fallback .flex-1 { flex: 1 1 0%; }
+    html.tw-fallback .shrink-0 { flex-shrink: 0; }
+    html.tw-fallback .items-center { align-items: center; }
+    html.tw-fallback .justify-between { justify-content: space-between; }
+    html.tw-fallback .justify-center { justify-content: center; }
+    html.tw-fallback .justify-end { justify-content: flex-end; }
+    html.tw-fallback .grid { display: grid; gap: 1rem; }
+    html.tw-fallback .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    @media (min-width: 768px) {
+      html.tw-fallback .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      html.tw-fallback .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      html.tw-fallback .md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    html.tw-fallback .w-64 { width: 16rem; }
+    html.tw-fallback .w-\[72px\] { width: 72px; }
+    html.tw-fallback .w-full { width: 100%; }
+    html.tw-fallback .max-w-\[1440px\] { max-width: 1440px; }
+    html.tw-fallback .mx-auto { margin-left: auto; margin-right: auto; }
+    html.tw-fallback .min-w-0 { min-width: 0; }
+    html.tw-fallback .h-16 { height: 4rem; }
+    html.tw-fallback .h-9 { height: 2.25rem; }
+    html.tw-fallback .w-9 { width: 2.25rem; }
+    html.tw-fallback .h-8 { height: 2rem; }
+    html.tw-fallback .w-8 { width: 2rem; }
+    html.tw-fallback .gap-1 { gap: 0.25rem; }
+    html.tw-fallback .gap-2 { gap: 0.5rem; }
+    html.tw-fallback .gap-3 { gap: 0.75rem; }
+    html.tw-fallback .gap-4 { gap: 1rem; }
+    html.tw-fallback .gap-6 { gap: 1.5rem; }
+    html.tw-fallback .p-3 { padding: 0.75rem; }
+    html.tw-fallback .p-4 { padding: 1rem; }
+    html.tw-fallback .p-5 { padding: 1.25rem; }
+    html.tw-fallback .p-6 { padding: 1.5rem; }
+    html.tw-fallback .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+    html.tw-fallback .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+    html.tw-fallback .px-4 { padding-left: 1rem; padding-right: 1rem; }
+    html.tw-fallback .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+    html.tw-fallback .px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
+    html.tw-fallback .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+    html.tw-fallback .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+    html.tw-fallback .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+    html.tw-fallback .py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+    html.tw-fallback .bg-primary { background-color: #173B65; }
+    html.tw-fallback .text-on-primary { color: #FFFFFF; }
+    html.tw-fallback .bg-secondary { background-color: #2563EB; }
+    html.tw-fallback .text-on-secondary { color: #FFFFFF; }
+    html.tw-fallback .bg-surface { background-color: #FFFFFF; }
+    html.tw-fallback .bg-background { background-color: #F8FAFC; }
+    html.tw-fallback .bg-primary-container { background-color: #EBF1FF; }
+    html.tw-fallback .text-on-primary-container { color: #173B65; }
+    html.tw-fallback .bg-success-container { background-color: #DCFCE7; }
+    html.tw-fallback .text-on-success-container { color: #14532D; }
+    html.tw-fallback .bg-warning-container { background-color: #FEF3C7; }
+    html.tw-fallback .text-on-warning-container { color: #78350F; }
+    html.tw-fallback .bg-error-container { background-color: #FEE2E2; }
+    html.tw-fallback .text-on-error-container { color: #7F1D1D; }
+    html.tw-fallback .bg-neutral-container { background-color: #F1F5F9; }
+    html.tw-fallback .text-on-neutral-container { color: #334155; }
+    html.tw-fallback .text-on-surface { color: #1E293B; }
+    html.tw-fallback .text-on-surface-variant { color: #64748B; }
+    html.tw-fallback .border { border: 1px solid #E2E8F0; }
+    html.tw-fallback .border-b { border-bottom: 1px solid #E2E8F0; }
+    html.tw-fallback .border-t { border-top: 1px solid #E2E8F0; }
+    html.tw-fallback .border-outline-variant { border-color: #E2E8F0; }
+    html.tw-fallback .rounded-sm { border-radius: 6px; }
+    html.tw-fallback .rounded { border-radius: 8px; }
+    html.tw-fallback .rounded-md { border-radius: 12px; }
+    html.tw-fallback .rounded-full { border-radius: 9999px; }
+    html.tw-fallback .shadow-sm { box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06); }
+    html.tw-fallback .sticky { position: sticky; top: 0; z-index: 20; }
+    html.tw-fallback .fixed { position: fixed; }
+    html.tw-fallback .inset-0 { inset: 0; }
+    html.tw-fallback .relative { position: relative; }
+    html.tw-fallback .absolute { position: absolute; }
+    html.tw-fallback table { width: 100%; border-collapse: collapse; }
+    html.tw-fallback th, html.tw-fallback td { padding: 0.625rem 0.75rem; text-align: left; border-bottom: 1px solid #E2E8F0; }
+    html.tw-fallback button { cursor: pointer; }
   </style>
 </head>
 <body class="bg-background text-on-background font-body antialiased">
@@ -1458,6 +1545,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       function renderApp() {
         const roleCfg = ROLES[state.role];
+        const roleSwitcher = document.getElementById('role-switcher');
+        if (roleSwitcher && roleSwitcher.value !== state.role) roleSwitcher.value = state.role;
         document.getElementById('sidebar-role-label').textContent = roleCfg.label;
         document.getElementById('user-name').textContent = roleCfg.userName;
         document.getElementById('user-initials').textContent = roleCfg.userInitials;
