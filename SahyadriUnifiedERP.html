@@ -4,9 +4,6 @@
   <title>Sahyadri ERP — Projects &amp; Skill Lab Management System</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config" data-stitch-original-src="e8e27c721aa610ff===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
-if (typeof document !== 'undefined' && !globalThis.tailwind) {
-  document.documentElement.classList.add('tw-fallback');
-}
 globalThis.tailwind = globalThis.tailwind || {};
 globalThis.tailwind.config = {
   darkMode: 'class',
@@ -114,90 +111,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
     }
     [hidden] { display: none !important; }
-    /* Offline / CDN-blocked fallback styles */
-    html.tw-fallback body { margin: 0; font-family: 'Lato', system-ui, -apple-system, sans-serif; background: #F8FAFC; color: #1E293B; }
-    html.tw-fallback *, html.tw-fallback *::before, html.tw-fallback *::after { box-sizing: border-box; }
-    html.tw-fallback .min-h-screen { min-height: 100vh; }
-    html.tw-fallback .flex { display: flex; }
-    html.tw-fallback .inline-flex { display: inline-flex; }
-    html.tw-fallback .flex-col { flex-direction: column; }
-    html.tw-fallback .flex-1 { flex: 1 1 0%; }
-    html.tw-fallback .shrink-0 { flex-shrink: 0; }
-    html.tw-fallback .items-center { align-items: center; }
-    html.tw-fallback .justify-between { justify-content: space-between; }
-    html.tw-fallback .justify-center { justify-content: center; }
-    html.tw-fallback .justify-end { justify-content: flex-end; }
-    html.tw-fallback .grid { display: grid; gap: 1rem; }
-    html.tw-fallback .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
-    @media (min-width: 768px) {
-      html.tw-fallback .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      html.tw-fallback .md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-      html.tw-fallback .md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    }
-    html.tw-fallback .w-64 { width: 16rem; }
-    html.tw-fallback .w-\[72px\] { width: 72px; }
-    html.tw-fallback .w-full { width: 100%; }
-    html.tw-fallback .max-w-\[1440px\] { max-width: 1440px; }
-    html.tw-fallback .mx-auto { margin-left: auto; margin-right: auto; }
-    html.tw-fallback .min-w-0 { min-width: 0; }
-    html.tw-fallback .h-16 { height: 4rem; }
-    html.tw-fallback .h-9 { height: 2.25rem; }
-    html.tw-fallback .w-9 { width: 2.25rem; }
-    html.tw-fallback .h-8 { height: 2rem; }
-    html.tw-fallback .w-8 { width: 2rem; }
-    html.tw-fallback .gap-1 { gap: 0.25rem; }
-    html.tw-fallback .gap-2 { gap: 0.5rem; }
-    html.tw-fallback .gap-3 { gap: 0.75rem; }
-    html.tw-fallback .gap-4 { gap: 1rem; }
-    html.tw-fallback .gap-6 { gap: 1.5rem; }
-    html.tw-fallback .p-3 { padding: 0.75rem; }
-    html.tw-fallback .p-4 { padding: 1rem; }
-    html.tw-fallback .p-5 { padding: 1.25rem; }
-    html.tw-fallback .p-6 { padding: 1.5rem; }
-    html.tw-fallback .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
-    html.tw-fallback .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
-    html.tw-fallback .px-4 { padding-left: 1rem; padding-right: 1rem; }
-    html.tw-fallback .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
-    html.tw-fallback .px-6 { padding-left: 1.5rem; padding-right: 1.5rem; }
-    html.tw-fallback .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
-    html.tw-fallback .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
-    html.tw-fallback .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
-    html.tw-fallback .py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
-    html.tw-fallback .bg-primary { background-color: #173B65; }
-    html.tw-fallback .text-on-primary { color: #FFFFFF; }
-    html.tw-fallback .bg-secondary { background-color: #2563EB; }
-    html.tw-fallback .text-on-secondary { color: #FFFFFF; }
-    html.tw-fallback .bg-surface { background-color: #FFFFFF; }
-    html.tw-fallback .bg-background { background-color: #F8FAFC; }
-    html.tw-fallback .bg-primary-container { background-color: #EBF1FF; }
-    html.tw-fallback .text-on-primary-container { color: #173B65; }
-    html.tw-fallback .bg-success-container { background-color: #DCFCE7; }
-    html.tw-fallback .text-on-success-container { color: #14532D; }
-    html.tw-fallback .bg-warning-container { background-color: #FEF3C7; }
-    html.tw-fallback .text-on-warning-container { color: #78350F; }
-    html.tw-fallback .bg-error-container { background-color: #FEE2E2; }
-    html.tw-fallback .text-on-error-container { color: #7F1D1D; }
-    html.tw-fallback .bg-neutral-container { background-color: #F1F5F9; }
-    html.tw-fallback .text-on-neutral-container { color: #334155; }
-    html.tw-fallback .text-on-surface { color: #1E293B; }
-    html.tw-fallback .text-on-surface-variant { color: #64748B; }
-    html.tw-fallback .border { border: 1px solid #E2E8F0; }
-    html.tw-fallback .border-b { border-bottom: 1px solid #E2E8F0; }
-    html.tw-fallback .border-t { border-top: 1px solid #E2E8F0; }
-    html.tw-fallback .border-outline-variant { border-color: #E2E8F0; }
-    html.tw-fallback .rounded-sm { border-radius: 6px; }
-    html.tw-fallback .rounded { border-radius: 8px; }
-    html.tw-fallback .rounded-md { border-radius: 12px; }
-    html.tw-fallback .rounded-full { border-radius: 9999px; }
-    html.tw-fallback .shadow-sm { box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06); }
-    html.tw-fallback .sticky { position: sticky; top: 0; z-index: 20; }
-    html.tw-fallback .fixed { position: fixed; }
-    html.tw-fallback .inset-0 { inset: 0; }
-    html.tw-fallback .relative { position: relative; }
-    html.tw-fallback .absolute { position: absolute; }
-    html.tw-fallback table { width: 100%; border-collapse: collapse; }
-    html.tw-fallback th, html.tw-fallback td { padding: 0.625rem 0.75rem; text-align: left; border-bottom: 1px solid #E2E8F0; }
-    html.tw-fallback button { cursor: pointer; }
   </style>
 </head>
 <body class="bg-background text-on-background font-body antialiased">
@@ -329,6 +242,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             { id: 'coord-dashboard', label: 'Project Dashboard', icon: 'dashboard' },
             { id: 'coord-groups', label: 'Project Groups & Wizard', icon: 'groups' },
             { id: 'coord-topics', label: 'Topic Approvals', icon: 'lightbulb' },
+            { id: 'coord-synopsis', label: 'Synopsis Schedule', icon: 'event_note' },
             { id: 'coord-diaries', label: 'Project Diary Reports', icon: 'menu_book' },
             { id: 'coord-reviews', label: 'Project Reviews', icon: 'rate_review' },
             { id: 'coord-stages', label: 'Stage & Marks Config', icon: 'grading' },
@@ -622,7 +536,28 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         diaryMode: 'list',
         selectedDiaryId: null,
         teamMembers: loadTeamMembers(),
+        teamActivity: [],
         groupFrozen: false,
+        chosenFaculty: 'Dr. Kavitha Rao',
+        guideAssigned: false,
+        projectSdg: 'SDG 9 — Industry, Innovation and Infrastructure',
+        projectSdgs: [
+          'SDG 9 — Industry, Innovation and Infrastructure',
+          'SDG 11 — Sustainable Cities and Communities',
+          'SDG 13 — Climate Action'
+        ],
+        projectDomain: 'AI / Machine Learning',
+        facultyPrefs: ['Dr. Kavitha Rao', 'Dr. Ramesh Kulkarni', 'Prof. Meera Nayak'],
+        guideApprovedGroup: false,
+        showStudPsForm: false,
+        guideStatements: ['', '', ''],
+        acceptedStatementIdx: -1,
+        synopsisStart: '',
+        synopsisDeadline: '',
+        synopsisFile: '',
+        synopsisStatus: 'Not Submitted',
+        synopsisComment: '',
+        activityStatus: { miniProject: true, majorProject: true, skillLab: true },
         skillPrefs: loadSkillPrefs(),
         skillFilter: 'All'
       };
@@ -676,7 +611,65 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         const title = navItem.label;
 
         if (routeId === 'coord-dashboard') {
+          const stMini = state.activityStatus.miniProject;
+          const stMajor = state.activityStatus.majorProject;
           return pageHeader(roleCfg.label, 'Project Management Overview', '<button data-go="coord-groups" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary hover:bg-secondary font-label text-label-lg">Create Project Group</button>') +
+            '<section class="bg-surface border border-outline-variant rounded p-4 shadow-sm flex flex-wrap items-center justify-between gap-4">' +
+              '<div><h2 class="font-title text-title-md text-on-surface">Student Activity Access Controls</h2><p class="text-xs text-on-surface-variant">When closed, students cannot open the activity. Coordinators, Guides &amp; HODs can still view previous year details.</p></div>' +
+              '<div class="flex flex-wrap gap-3">' +
+                '<button type="button" data-toggle-act="miniProject" class="toggle-activity-btn px-3.5 py-2 rounded-sm text-xs font-semibold border ' + (stMini ? 'bg-success-container text-on-success-container border-success/40' : 'bg-error-container text-on-error-container border-error/40') + '">Mini Project: ' + (stMini ? 'Active (Click to Close)' : 'Closed (Click to Open)') + '</button>' +
+                '<button type="button" data-toggle-act="majorProject" class="toggle-activity-btn px-3.5 py-2 rounded-sm text-xs font-semibold border ' + (stMajor ? 'bg-success-container text-on-success-container border-success/40' : 'bg-error-container text-on-error-container border-error/40') + '">Major Project: ' + (stMajor ? 'Active (Click to Close)' : 'Closed (Click to Open)') + '</button>' +
+              '</div>' +
+            '</section>' +
+            '<section class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-3">' +
+              '<div class="flex flex-wrap items-center justify-between gap-3">' +
+                '<div>' +
+                  '<h2 class="font-title text-title-md text-on-surface">Live Student Group: GRP-CSE-014 (' + state.teamMembers.length + ' / 4 Members)</h2>' +
+                  '<p class="text-xs text-on-surface-variant">Assigned Guide: <strong class="text-primary">' + escapeHtml(state.chosenFaculty) + '</strong> · Guide Status: <strong>' + (state.guideApprovedGroup ? 'Approved' : 'Pending') + '</strong></p>' +
+                  '<div class="flex flex-wrap gap-1.5 mt-2">' +
+                    (state.projectSdgs || [state.projectSdg]).map(function (g, idx) {
+                      return badge('status', 'SDG ' + (idx + 1) + ': ' + escapeHtml(g));
+                    }).join('') +
+                  '</div>' +
+                '</div>' +
+                '<div class="flex flex-wrap items-center gap-2">' +
+                  '<select id="coord-assign-guide-select" class="px-3 py-2 rounded-sm border border-outline-variant bg-surface text-xs">' +
+                    ['Dr. Kavitha Rao', 'Dr. Ramesh Kulkarni', 'Prof. Meera Nayak', 'Dr. Harish Shetty'].map(function (f) {
+                      return '<option value="' + f + '" ' + (state.chosenFaculty === f ? 'selected' : '') + '>' + f + '</option>';
+                    }).join('') +
+                  '</select>' +
+                  '<button id="coord-assign-guide-btn" type="button" class="px-3.5 py-2 rounded-sm bg-primary text-on-primary text-xs font-semibold">Assign Guide</button>' +
+                  '<button id="coord-freeze-group-btn" type="button" class="px-4 py-2 rounded-sm text-xs font-semibold ' + (state.groupFrozen ? 'bg-warning text-on-warning' : 'bg-error text-on-error') + '">' + (state.groupFrozen ? 'Unfreeze Group' : 'Freeze Group') + '</button>' +
+                '</div>' +
+              '</div>' +
+              (state.guideStatements.some(function (s) { return s && s.trim(); })
+                ? '<div class="border-t border-outline-variant pt-3 flex flex-col gap-2">' +
+                    '<div class="text-xs font-semibold text-on-surface">Guide-Submitted Problem Statements (Accept minimum 1):</div>' +
+                    state.guideStatements.map(function (st, idx) {
+                      if (!st || !st.trim()) return '';
+                      const isAcc = state.acceptedStatementIdx === idx;
+                      return '<div class="p-2.5 rounded-sm border ' + (isAcc ? 'border-success bg-success-container/40' : 'border-outline-variant') + ' flex items-center justify-between gap-3 text-sm">' +
+                        '<span><strong>PS ' + (idx + 1) + ':</strong> ' + escapeHtml(st) + '</span>' +
+                        (isAcc
+                          ? badge('success', 'Accepted')
+                          : '<button type="button" data-accept-ps="' + idx + '" class="coord-accept-ps-btn px-3 py-1 rounded-sm bg-primary text-on-primary text-xs font-semibold">Accept</button>') +
+                      '</div>';
+                    }).join('') +
+                  '</div>'
+                : '') +
+              (state.acceptedStatementIdx >= 0
+                ? '<div class="border-t border-outline-variant pt-3 flex flex-wrap items-end justify-between gap-3">' +
+                    '<div class="flex flex-wrap items-end gap-2">' +
+                      '<label class="flex flex-col gap-1"><span class="text-xs font-semibold text-on-surface">Schedule Synopsis Submission Date</span>' +
+                      '<input id="coord-syn-date" type="date" value="' + escapeHtml(state.synopsisDeadline) + '" class="px-3 py-1.5 rounded-sm border border-outline-variant text-sm"></label>' +
+                      '<button id="coord-syn-save-btn" type="button" class="px-3.5 py-2 rounded-sm bg-primary text-on-primary text-xs font-semibold">Schedule Date</button>' +
+                    '</div>' +
+                    (state.synopsisStatus === 'Approved' && state.synopsisFile
+                      ? '<div class="p-2.5 rounded-sm bg-success-container/50 border border-success/40 text-xs"><strong>Guide-Approved Synopsis:</strong> ' + escapeHtml(state.synopsisFile) + ' ' + badge('success', 'Approved') + '</div>'
+                      : badge('status', 'Synopsis: Awaiting Guide Approval')) +
+                  '</div>'
+                : '') +
+            '</section>' +
             '<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">' +
               kpiCard('Total Project Groups', '186', 'Minor: 94 · Major: 92', 'groups') +
               kpiCard('Total Students', '724', '98.4% allocated', 'person') +
@@ -869,6 +862,51 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
         if (routeId === 'guide-groups') {
           return pageHeader(roleCfg.label, title, '<button data-go="guide-attendance" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary hover:bg-secondary font-label text-label-lg">Enter Review Marks</button>') +
+            '<section class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-4">' +
+              '<div class="flex flex-wrap items-center justify-between gap-2">' +
+                '<div>' +
+                  '<h2 class="font-title text-title-md text-on-surface">GRP-CSE-014 — Assigned Group (' + state.teamMembers.length + '/4 Members)</h2>' +
+                  '<p class="text-xs text-on-surface-variant">Assigned Guide: <strong class="text-primary">' + escapeHtml(state.chosenFaculty) + '</strong> · Members: ' + state.teamMembers.map(function (m) { return escapeHtml(m.name) + ' (' + escapeHtml(m.usn) + ')'; }).join(', ') + '</p>' +
+                  '<div class="flex flex-wrap gap-1.5 mt-1.5">' +
+                    (state.projectSdgs || [state.projectSdg]).map(function (g, idx) {
+                      return badge('status', 'SDG ' + (idx + 1) + ': ' + escapeHtml(g));
+                    }).join('') +
+                  '</div>' +
+                '</div>' +
+                (state.guideApprovedGroup
+                  ? badge('success', 'Group Approved')
+                  : '<button id="guide-approve-grp-btn" type="button" class="px-4 py-2 rounded-sm bg-success text-white font-label text-label-sm">Approve Group</button>') +
+              '</div>' +
+              (state.guideApprovedGroup
+                ? '<div class="border-t border-outline-variant pt-4 flex flex-col gap-3">' +
+                    '<div class="font-label text-label-sm text-on-surface">Problem Statements (View Only — Guide cannot edit)</div>' +
+                    '<div class="grid grid-cols-1 md:grid-cols-3 gap-3">' +
+                      [0, 1, 2].map(function (i) {
+                        const isAcc = state.acceptedStatementIdx === i;
+                        return '<div class="p-3 rounded-sm border ' + (isAcc ? 'border-success bg-success-container/40' : 'border-outline-variant bg-surface-container-low') + '">' +
+                          '<div class="flex items-center justify-between mb-1"><span class="text-xs font-semibold text-on-surface-variant">Problem Statement ' + (i + 1) + '</span>' + (isAcc ? badge('success', 'Approved') : '') + '</div>' +
+                          '<div class="text-sm text-on-surface">' + (state.guideStatements[i] ? escapeHtml(state.guideStatements[i]) : '<span class="text-on-surface-variant italic">Not submitted yet</span>') + '</div>' +
+                        '</div>';
+                      }).join('') +
+                    '</div>' +
+                    (state.acceptedStatementIdx >= 0 && state.guideStatements[state.acceptedStatementIdx]
+                      ? '<div class="p-3 rounded-sm bg-success-container/50 border border-success/40 text-sm"><strong>Approved Problem Statement (PS ' + (state.acceptedStatementIdx + 1) + '):</strong> ' + escapeHtml(state.guideStatements[state.acceptedStatementIdx]) + '</div>'
+                      : '') +
+                    (state.synopsisFile
+                      ? '<div class="p-3 rounded-sm border border-outline-variant bg-surface-container-low flex flex-wrap items-center justify-between gap-3">' +
+                          '<div><div class="text-xs font-semibold text-on-surface-variant">Submitted Synopsis</div><div class="text-sm font-mono text-primary">' + escapeHtml(state.synopsisFile) + '</div>' +
+                          (state.synopsisComment ? '<div class="text-xs text-warning mt-1">Changes note: ' + escapeHtml(state.synopsisComment) + '</div>' : '') + '</div>' +
+                          '<div class="flex items-center gap-2">' +
+                            (state.synopsisStatus === 'Approved'
+                              ? badge('success', 'Approved (Visible to Coordinator)')
+                              : '<button id="guide-syn-approve-btn" type="button" class="px-3 py-1.5 rounded-sm bg-success text-white text-xs font-semibold">Approve Synopsis</button>' +
+                                '<button id="guide-syn-changes-btn" type="button" class="px-3 py-1.5 rounded-sm bg-warning text-on-warning text-xs font-semibold">Needs Changes</button>') +
+                          '</div>' +
+                        '</div>'
+                      : '') +
+                  '</div>'
+                : '') +
+            '</section>' +
             '<section class="grid grid-cols-1 sm:grid-cols-3 gap-4">' +
               kpiCard('Assigned Groups', '4', 'Sem 5 &amp; Sem 7', 'groups') +
               kpiCard('Pending Diaries', '3', 'Awaiting sign-off', 'edit_calendar') +
@@ -884,6 +922,61 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               '</tr></thead><tbody class="divide-y divide-outline-variant">' +
                 '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-014</td><td class="px-4 py-3">Edge AI Traffic Signal Optimization</td><td class="px-4 py-3 font-mono text-mono-sm">4 Students</td><td class="px-4 py-3">' + badge('success', 'Review 2 Open') + '</td></tr>' +
                 '<tr><td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-022</td><td class="px-4 py-3">Smart Campus Energy Metering</td><td class="px-4 py-3 font-mono text-mono-sm">4 Students</td><td class="px-4 py-3">' + badge('warning', 'Diary Pending') + '</td></tr>' +
+              '</tbody></table>' +
+            '</section>';
+        }
+
+        if (routeId === 'coord-synopsis') {
+          const todayStr = new Date().toISOString().slice(0, 10);
+          const guideApprovedSyn = state.synopsisStatus === 'Approved' && Boolean(state.synopsisFile);
+          const isOverdue = state.synopsisDeadline && todayStr > state.synopsisDeadline && !guideApprovedSyn;
+          const grpStatus = guideApprovedSyn ? 'Approved by Guide' : (isOverdue ? 'Overdue / Pending Guide' : 'Awaiting Guide Approval');
+          return pageHeader(roleCfg.label, 'Synopsis Schedule & Tracking', badge(isOverdue ? 'error' : 'status', isOverdue ? 'Deadline Crossed' : (state.synopsisDeadline ? 'Scheduled' : 'Not Scheduled'))) +
+            '<section class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-4">' +
+              '<div class="font-title text-title-md text-on-surface">Set Synopsis Submission Window</div>' +
+              '<div class="flex flex-wrap items-end gap-3">' +
+                '<label class="flex flex-col gap-1"><span class="text-xs font-semibold text-on-surface">Starting Date *</span>' +
+                  '<input id="cs-start" type="date" value="' + escapeHtml(state.synopsisStart) + '" class="px-3 py-2 rounded-sm border border-outline-variant text-sm"></label>' +
+                '<label class="flex flex-col gap-1"><span class="text-xs font-semibold text-on-surface">Deadline Date *</span>' +
+                  '<input id="cs-deadline" type="date" value="' + escapeHtml(state.synopsisDeadline) + '" class="px-3 py-2 rounded-sm border border-outline-variant text-sm"></label>' +
+                '<button id="cs-save-btn" type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary text-xs font-semibold">Save Schedule &amp; Alert Students</button>' +
+              '</div>' +
+            '</section>' +
+            (isOverdue
+              ? '<div class="p-4 rounded-sm bg-error-container text-on-error-container text-sm flex items-center justify-between gap-3">' +
+                  '<span><strong>Overdue Alert:</strong> GRP-CSE-014 has not submitted after deadline (' + escapeHtml(state.synopsisDeadline) + '). Assigned guide <strong>' + escapeHtml(state.chosenFaculty) + '</strong> must be alerted.</span>' +
+                  '<button id="cs-alert-guide-btn" type="button" class="px-3 py-1.5 rounded-sm bg-error text-on-error text-xs font-semibold">Alert Assigned Guide</button>' +
+                '</div>'
+              : '') +
+            '<section class="bg-surface border border-outline-variant rounded shadow-sm overflow-hidden">' +
+              '<table class="w-full text-left border-collapse"><thead class="bg-surface-container border-b border-outline-variant"><tr>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Group</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Assigned Guide</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">File</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Status</th>' +
+                '<th class="px-4 py-3 text-on-neutral-container font-label text-label-sm">Action</th>' +
+              '</tr></thead><tbody class="divide-y divide-outline-variant">' +
+                '<tr>' +
+                  '<td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-014</td>' +
+                  '<td class="px-4 py-3 text-body-sm">' + escapeHtml(state.chosenFaculty) + '</td>' +
+                  '<td class="px-4 py-3 text-body-sm font-mono">' + (guideApprovedSyn ? escapeHtml(state.synopsisFile) : '—') + '</td>' +
+                  '<td class="px-4 py-3">' + badge(guideApprovedSyn ? 'success' : isOverdue ? 'error' : 'warning', grpStatus) + '</td>' +
+                  '<td class="px-4 py-3"><button id="cs-notify-stu-btn" type="button" class="px-3 py-1 rounded-sm border border-outline-variant text-xs font-semibold">Alert Student</button></td>' +
+                '</tr>' +
+                '<tr>' +
+                  '<td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-022</td>' +
+                  '<td class="px-4 py-3 text-body-sm">Prof. Meera Nayak</td>' +
+                  '<td class="px-4 py-3 text-body-sm font-mono">GRP-CSE-022_Syn.pdf</td>' +
+                  '<td class="px-4 py-3">' + badge('success', 'Submitted') + '</td>' +
+                  '<td class="px-4 py-3"><span class="text-xs text-on-surface-variant">On time</span></td>' +
+                '</tr>' +
+                '<tr>' +
+                  '<td class="px-4 py-3 font-mono text-mono-sm text-primary">GRP-CSE-031</td>' +
+                  '<td class="px-4 py-3 text-body-sm">Dr. Ramesh Kulkarni</td>' +
+                  '<td class="px-4 py-3 text-body-sm font-mono">GRP-CSE-031_Syn.pdf</td>' +
+                  '<td class="px-4 py-3">' + badge('warning', 'Late Submitted') + '</td>' +
+                  '<td class="px-4 py-3"><span class="text-xs text-on-surface-variant">Late</span></td>' +
+                '</tr>' +
               '</tbody></table>' +
             '</section>';
         }
@@ -976,52 +1069,157 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         }
 
         if (routeId === 'stud-dashboard') {
-          return pageHeader(roleCfg.label, title, '<button data-go="stud-diary" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Submit Weekly Diary</button>') +
+          const psApproved = state.acceptedStatementIdx >= 0 && Boolean(state.guideStatements[state.acceptedStatementIdx]);
+          return pageHeader(
+            roleCfg.label,
+            title,
+            '<div class="flex flex-wrap gap-2">' +
+              (psApproved
+                ? '<button type="button" disabled class="px-4 py-2 rounded-sm bg-neutral-container text-on-neutral-container font-label text-label-lg opacity-60 cursor-not-allowed">Problem Statement (Approved)</button>'
+                : '<button id="stud-open-ps-btn" type="button" class="px-4 py-2 rounded-sm bg-secondary text-on-secondary font-label text-label-lg">Problem Statement</button>') +
+              '<button data-go="stud-diary" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Submit Weekly Diary</button>' +
+            '</div>'
+          ) +
+            (psApproved
+              ? '<section class="bg-success-container/50 border border-success/40 rounded p-4 shadow-sm flex items-center justify-between gap-3">' +
+                  '<div><div class="text-xs font-semibold text-on-success-container uppercase">Approved Problem Statement (PS ' + (state.acceptedStatementIdx + 1) + ')</div>' +
+                  '<div class="text-sm font-bold text-on-surface mt-0.5">' + escapeHtml(state.guideStatements[state.acceptedStatementIdx]) + '</div></div>' +
+                  badge('success', 'Coordinator Approved') +
+                '</section>'
+              : '') +
+            (state.synopsisDeadline
+              ? '<section class="bg-surface border border-outline-variant rounded p-4 shadow-sm flex flex-col gap-3">' +
+                  '<div class="flex flex-wrap items-center justify-between gap-2">' +
+                    '<div><div class="text-sm font-semibold text-on-surface">Synopsis Submission</div>' +
+                    '<div class="text-xs text-on-surface-variant">Deadline: <strong>' + escapeHtml(state.synopsisDeadline) + '</strong></div></div>' +
+                    badge(state.synopsisStatus === 'Approved' ? 'success' : state.synopsisStatus === 'Needs Changes' ? 'error' : 'warning', state.synopsisStatus) +
+                  '</div>' +
+                  (state.synopsisStatus === 'Needs Changes' && state.synopsisComment
+                    ? '<div class="p-2.5 rounded-sm bg-error-container text-on-error-container text-xs"><strong>Guide Requested Changes:</strong> ' + escapeHtml(state.synopsisComment) + '</div>'
+                    : '') +
+                  (state.synopsisStatus !== 'Approved'
+                    ? '<div class="flex flex-wrap items-center gap-2">' +
+                        '<label class="flex-1 min-w-[220px] px-3 py-2 rounded-sm border border-dashed border-primary/50 bg-surface-container-low text-sm cursor-pointer flex items-center gap-2">' +
+                          '<span class="material-symbols-outlined text-primary text-[18px]">upload_file</span>' +
+                          '<span id="stud-syn-file-label" class="truncate text-on-surface-variant">' + (state.synopsisFile ? escapeHtml(state.synopsisFile) : 'Choose PDF / DOC synopsis file...') + '</span>' +
+                          '<input id="stud-syn-file-input" type="file" accept=".pdf,.doc,.docx" class="hidden">' +
+                        '</label>' +
+                        '<button id="stud-syn-submit-btn" type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary text-xs font-semibold">' + (state.synopsisStatus === 'Needs Changes' ? 'Resubmit Synopsis' : 'Upload &amp; Submit') + '</button>' +
+                      '</div>'
+                    : '<div class="text-xs text-on-surface-variant">Approved file: <strong class="font-mono text-primary">' + escapeHtml(state.synopsisFile) + '</strong></div>') +
+                '</section>'
+              : '') +
+            (state.showStudPsForm && !psApproved
+              ? '<section class="bg-surface border border-secondary rounded p-5 shadow-sm flex flex-col gap-3">' +
+                  '<div class="flex items-center justify-between"><h2 class="font-title text-title-md text-on-surface">Submit 3 Problem Statements (Coordinator Approval)</h2>' +
+                  (state.acceptedStatementIdx >= 0 ? badge('success', 'PS ' + (state.acceptedStatementIdx + 1) + ' Accepted') : badge('warning', 'Awaiting Coordinator')) + '</div>' +
+                  '<div class="grid grid-cols-1 md:grid-cols-3 gap-3">' +
+                    [0, 1, 2].map(function (i) {
+                      return '<label class="flex flex-col gap-1"><span class="text-xs text-on-surface-variant">Problem Statement ' + (i + 1) + ' *</span>' +
+                        '<input id="stud-ps-' + i + '" type="text" value="' + escapeHtml(state.guideStatements[i] || '') + '" placeholder="Enter problem statement ' + (i + 1) + '..." class="px-3 py-2 rounded-sm border border-outline-variant text-sm"></label>';
+                    }).join('') +
+                  '</div>' +
+                  '<div class="flex gap-2"><button id="stud-submit-ps-btn" type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-sm">Submit 3 Problem Statements to Coordinator</button>' +
+                  '<button id="stud-close-ps-btn" type="button" class="px-3 py-2 rounded-sm border border-outline-variant text-xs font-medium">Close</button></div>' +
+                '</section>'
+              : '') +
             '<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">' +
-              kpiCard('Project Group', 'GRP-CSE-014', 'Major Project · Sem 7', 'groups') +
+              kpiCard('Project Group', 'GRP-CSE-014', state.teamMembers.length + ' / 4 Members · Guide: ' + state.chosenFaculty, 'groups') +
               kpiCard('Review Marks', '18.5 / 20', 'Stages 1–3 complete', 'grade') +
               kpiCard('Skill Lab Course', 'SKL-201', 'Cloud &amp; DevOps', 'science') +
               kpiCard('Plagiarism Status', '8%', 'Accepted (Attempt 1)', 'plagiarism') +
             '</section>' +
+            (function () {
+              const currentUsns = state.teamMembers.map(function (m) { return m.usn; });
+              const candidates = AVAILABLE_STUDENTS.filter(function (s) { return currentUsns.indexOf(s.usn) === -1; });
+              const atMax = state.teamMembers.length >= 4;
+              const canEdit = !state.groupFrozen;
+              return '<section class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-4">' +
+                '<div class="flex flex-wrap items-center justify-between gap-2">' +
+                  '<div><h2 class="font-headline text-headline-md text-on-surface">My Team — GRP-CSE-014</h2>' +
+                  '<p class="text-xs text-on-surface-variant">Add or remove members directly from your dashboard (Min 1, Max 4)</p></div>' +
+                  badge(state.groupFrozen ? 'error' : 'success', state.groupFrozen ? 'Frozen' : state.teamMembers.length + ' / 4 Members') +
+                '</div>' +
+                (canEdit
+                  ? '<div class="flex flex-wrap items-end gap-2.5">' +
+                      '<input id="team-add-name" type="text" placeholder="Student Name *" class="px-3 py-2 rounded-sm border border-outline-variant bg-surface text-sm flex-1 min-w-[160px]" ' + (atMax ? 'disabled' : '') + '>' +
+                      '<input id="team-add-usn" type="text" placeholder="USN (e.g. 4SF23CS088) *" class="px-3 py-2 rounded-sm border border-outline-variant bg-surface text-sm w-44 uppercase" ' + (atMax ? 'disabled' : '') + '>' +
+                      '<input id="team-add-cgpa" type="number" step="0.01" min="0" max="10" placeholder="CGPA *" class="px-3 py-2 rounded-sm border border-outline-variant bg-surface text-sm w-24" ' + (atMax ? 'disabled' : '') + '>' +
+                      '<button id="team-add-btn" type="button" ' + (atMax ? 'disabled' : '') + ' class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-sm disabled:opacity-50">+ Add Member</button>' +
+                    '</div>'
+                  : '<div class="p-2.5 rounded-sm bg-error-container text-on-error-container text-xs">Group is frozen. Contact Project Coordinator for changes.</div>') +
+                '<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">' +
+                  state.teamMembers.map(function (m) {
+                    const isLead = m.role === 'Team Lead';
+                    return '<div class="p-3 rounded-sm border border-outline-variant flex items-center justify-between gap-2">' +
+                      '<div><div class="text-sm font-medium text-on-surface">' + escapeHtml(m.name) + '</div><div class="text-xs font-mono text-primary">' + escapeHtml(m.usn) + ' &middot; ' + escapeHtml(m.role) + '</div></div>' +
+                      (canEdit && !isLead && state.teamMembers.length > 1
+                        ? '<button type="button" data-remove-usn="' + escapeHtml(m.usn) + '" class="team-remove-btn px-2.5 py-1 rounded-sm bg-error-container text-on-error-container text-xs font-semibold">Remove</button>'
+                        : badge(isLead ? 'success' : 'status', isLead ? 'Lead' : 'Locked')) +
+                    '</div>';
+                  }).join('') +
+                '</div>' +
+              '</section>';
+            })() +
             '<section class="bg-surface border border-outline-variant rounded p-5 shadow-sm flex flex-col gap-3">' +
               '<h2 class="font-headline text-headline-md text-on-surface">Recent Activity Timeline</h2>' +
+              state.teamActivity.map(function (ev) {
+                return '<div class="p-3 rounded-sm border border-primary/30 bg-primary-container/30 flex justify-between"><span>' + escapeHtml(ev.msg) + '</span><span class="font-mono text-mono-sm text-on-surface-variant">' + escapeHtml(ev.time) + '</span></div>';
+              }).join('') +
               '<div class="p-3 rounded-sm border border-outline-variant flex justify-between"><span>Second Presentation marks published by Dr. Kavitha Rao</span><span class="font-mono text-mono-sm text-on-surface-variant">14 Oct 2026</span></div>' +
               '<div class="p-3 rounded-sm border border-outline-variant flex justify-between"><span>Skill Lab SKL-201 attendance updated (92%)</span><span class="font-mono text-mono-sm text-on-surface-variant">12 Oct 2026</span></div>' +
             '</section>';
         }
 
         if (routeId === 'stud-activities') {
+          const stMini = state.activityStatus.miniProject;
+          const stMajor = state.activityStatus.majorProject;
+          const stSkill = state.activityStatus.skillLab;
           return pageHeader(roleCfg.label, 'Select Academic Activity', badge('status', 'AY 2026–27 · Sem 7 CSE')) +
-            '<p class="font-body text-body-md text-on-surface-variant">Direct Student Portal entry (no login required in prototype). Select an activity below to open its workflow dashboard.</p>' +
+            '<p class="font-body text-body-md text-on-surface-variant">Direct Student Portal entry (no login required in prototype). Activities closed by their Coordinator cannot be opened by students.</p>' +
             '<section class="grid grid-cols-1 md:grid-cols-3 gap-6">' +
-              '<div class="bg-surface border border-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-3 hover:border-secondary transition-colors">' +
+              '<div class="bg-surface border border-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-3 ' + (stMini ? 'hover:border-secondary' : 'opacity-75') + ' transition-colors">' +
                 '<div class="w-11 h-11 rounded bg-primary-container text-primary flex items-center justify-center"><span class="material-symbols-outlined">folder_copy</span></div>' +
                 '<h2 class="font-headline text-headline-md text-on-surface">Mini Project</h2>' +
                 '<p class="font-body text-body-sm text-on-surface-variant flex-1">Team formation (1–4), branch CGPA eligibility, faculty preferences, 3 problem statements, separate Synopsis &amp; PPT uploads, Phase 1/2 marks, and 4-attempt PDF report.</p>' +
-                '<div class="flex items-center justify-between pt-2">' + badge('success', 'Active') +
-                '<button type="button" data-go="stud-mini" class="nav-jump px-3 py-1.5 rounded-sm bg-primary text-on-primary font-label text-label-sm">Open Mini Project →</button></div>' +
+                '<div class="flex items-center justify-between pt-2">' + badge(stMini ? 'success' : 'error', stMini ? 'Active' : 'Closed') +
+                (stMini
+                  ? '<button type="button" data-go="' + (state.guideAssigned ? 'stud-dashboard' : 'stud-project') + '" class="nav-jump px-3 py-1.5 rounded-sm bg-primary text-on-primary font-label text-label-sm">Open Mini Project →</button>'
+                  : '<span class="text-xs font-semibold text-error">Closed by Coordinator</span>') + '</div>' +
               '</div>' +
-              '<div class="bg-surface border border-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-3 hover:border-secondary transition-colors">' +
+              '<div class="bg-surface border border-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-3 ' + (stMajor ? 'hover:border-secondary' : 'opacity-75') + ' transition-colors">' +
                 '<div class="w-11 h-11 rounded bg-success-container text-on-success-container flex items-center justify-center"><span class="material-symbols-outlined">layers</span></div>' +
                 '<h2 class="font-headline text-headline-md text-on-surface">Major Project</h2>' +
                 '<p class="font-body text-body-sm text-on-surface-variant flex-1">Continue previous Mini Project team, guide, or topic (Option A) or start fresh (Option B). Includes diary, reviews, publications, plagiarism verification, and final exam.</p>' +
-                '<div class="flex items-center justify-between pt-2">' + badge('warning', 'Setup Choices') +
-                '<button type="button" data-go="stud-major" class="nav-jump px-3 py-1.5 rounded-sm bg-primary text-on-primary font-label text-label-sm">Open Major Project →</button></div>' +
+                '<div class="flex items-center justify-between pt-2">' + badge(stMajor ? 'success' : 'error', stMajor ? 'Active' : 'Closed') +
+                (stMajor
+                  ? '<button type="button" data-go="stud-project" class="nav-jump px-3 py-1.5 rounded-sm bg-primary text-on-primary font-label text-label-sm">Open Major Project →</button>'
+                  : '<span class="text-xs font-semibold text-error">Closed by Coordinator</span>') + '</div>' +
               '</div>' +
-              '<div class="bg-surface border border-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-3 hover:border-secondary transition-colors">' +
+              '<div class="bg-surface border border-outline-variant rounded-md p-6 shadow-sm flex flex-col gap-3 ' + (stSkill ? 'hover:border-secondary' : 'opacity-75') + ' transition-colors">' +
                 '<div class="w-11 h-11 rounded bg-warning-container text-on-warning-container flex items-center justify-center"><span class="material-symbols-outlined">science</span></div>' +
                 '<h2 class="font-headline text-headline-md text-on-surface">Skill Lab</h2>' +
                 '<p class="font-body text-body-sm text-on-surface-variant flex-1">Browse skill_course catalog, provider details, submit ordered preferences, view seat allocation, attendance, marks (≥50 grade card rule), and certificates.</p>' +
-                '<div class="flex items-center justify-between pt-2">' + badge('success', 'SKL-201 Enrolled') +
-                '<button type="button" data-go="stud-skill" class="nav-jump px-3 py-1.5 rounded-sm bg-primary text-on-primary font-label text-label-sm">Open Skill Lab →</button></div>' +
+                '<div class="flex items-center justify-between pt-2">' + badge(stSkill ? 'success' : 'error', stSkill ? 'Active' : 'Closed') +
+                (stSkill
+                  ? '<button type="button" data-go="stud-skill" class="nav-jump px-3 py-1.5 rounded-sm bg-primary text-on-primary font-label text-label-sm">Open Skill Lab →</button>'
+                  : '<span class="text-xs font-semibold text-error">Closed by Coordinator</span>') + '</div>' +
               '</div>' +
             '</section>';
+        }
+
+        if (routeId === 'stud-mini' && !state.activityStatus.miniProject) {
+          return pageHeader(roleCfg.label, 'Mini Project Closed', badge('error', 'Closed by Coordinator')) +
+            '<div class="bg-surface border border-outline-variant rounded p-8 text-center">' +
+              '<p class="text-body-md text-on-surface-variant mb-4">Mini Project is currently closed by the Project Coordinator. Students cannot access it. Coordinators and HODs can still view previous year records.</p>' +
+              '<button type="button" data-go="stud-activities" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-sm">&larr; Back to Academic Activities</button>' +
+            '</div>';
         }
 
         if (routeId === 'stud-mini') {
           return pageHeader(roleCfg.label, 'Mini Project Workflow', badge('status', 'GRP-MINI-CSE-08')) +
             '<section class="grid grid-cols-1 md:grid-cols-3 gap-4">' +
-              kpiCard('Team Size', '2 / 4', 'Min 1 · Max 4 (branch rule)', 'groups') +
+              kpiCard('Team Size', state.teamMembers.length + ' / 4', 'Min 1 · Max 4 (branch rule)', 'groups') +
               kpiCard('Problem Statements', '3 / 3', 'Dual Guide + Coord approval', 'lightbulb') +
               kpiCard('Final PDF Attempts', state.miniFinalAttempt + ' / 4', 'Latest version active', 'picture_as_pdf') +
             '</section>' +
@@ -1045,6 +1243,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               '<p class="font-body text-body-sm text-on-surface-variant">Every previous version is kept internally; the latest version is marked active for group members, guide, coordinator, and HOD. Removing a file never removes marks.</p>' +
               '<div class="p-3 rounded-sm border border-outline-variant flex justify-between items-center"><span class="font-mono text-mono-sm">Mini_Final_Report_Attempt_' + state.miniFinalAttempt + '.pdf</span>' + badge('success', 'Active · Attempt ' + state.miniFinalAttempt + ' of 4') + '</div>' +
             '</section>';
+        }
+
+        if (routeId === 'stud-major' && !state.activityStatus.majorProject) {
+          return pageHeader(roleCfg.label, 'Major Project Closed', badge('error', 'Closed by Coordinator')) +
+            '<div class="bg-surface border border-outline-variant rounded p-8 text-center">' +
+              '<p class="text-body-md text-on-surface-variant mb-4">Major Project is currently closed by the Project Coordinator. Students cannot access it. Coordinators and HODs can still view previous year records.</p>' +
+              '<button type="button" data-go="stud-activities" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-sm">&larr; Back to Academic Activities</button>' +
+            '</div>';
         }
 
         if (routeId === 'stud-major') {
@@ -1084,22 +1290,43 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           return pageHeader(roleCfg.label, title, badge(state.groupFrozen ? 'error' : 'success', state.groupFrozen ? 'Group Frozen' : 'Members Editable (' + state.teamMembers.length + '/4)')) +
             '<section class="bg-surface border border-outline-variant rounded p-6 shadow-sm flex flex-col gap-4">' +
               '<div class="flex items-center justify-between border-b border-outline-variant pb-3">' +
-                '<div><span class="font-mono text-mono-sm text-primary">GRP-CSE-014</span><h2 class="font-headline text-headline-md text-on-surface">Edge AI Traffic Signal Optimization</h2></div>' +
-                badge('success', 'Topic Approved') +
+                '<div><span class="font-mono text-mono-sm text-primary">GRP-CSE-014</span><h2 class="font-headline text-headline-md text-on-surface">Team Leader: ' + escapeHtml((state.teamMembers.find(function (m) { return m.role === 'Team Lead'; }) || state.teamMembers[0]).name) + '</h2></div>' +
+                badge('status', state.teamMembers.length + ' / 4 Members') +
               '</div>' +
-              '<p class="font-body text-body-md text-on-surface">Real-time adaptive traffic signal controller using quantized vision models on edge nodes to prioritize emergency vehicles.</p>' +
-              '<div class="text-body-sm text-on-surface-variant">Faculty Guide: <strong class="text-on-surface">Dr. Kavitha Rao</strong> &middot; Group Size: <strong class="text-on-surface">' + state.teamMembers.length + ' / 4</strong> (Min 1, Max 4)</div>' +
+              '<div class="text-body-sm text-on-surface-variant">1st Preference (Notified): <strong class="text-on-surface">' + escapeHtml(state.facultyPrefs[0]) + '</strong> &middot; Group Size: <strong class="text-on-surface">' + state.teamMembers.length + ' / 4</strong></div>' +
+              '<div class="flex flex-col gap-3 p-4 rounded-sm bg-surface-container-low border border-outline-variant">' +
+                '<div class="font-label text-label-sm text-on-surface">Select 3 UN SDG Goals *</div>' +
+                '<div class="grid grid-cols-1 md:grid-cols-3 gap-3">' +
+                  [0, 1, 2].map(function (i) {
+                    return '<label class="flex flex-col gap-1">' +
+                      '<span class="text-xs text-on-surface-variant">SDG Goal ' + (i + 1) + ' *</span>' +
+                      '<select id="stud-sdg-' + i + '" class="px-3 py-2 rounded-sm border border-outline-variant bg-surface text-sm">' +
+                        ['SDG 3 — Good Health and Well-Being', 'SDG 4 — Quality Education', 'SDG 7 — Affordable and Clean Energy', 'SDG 8 — Decent Work and Economic Growth', 'SDG 9 — Industry, Innovation and Infrastructure', 'SDG 11 — Sustainable Cities and Communities', 'SDG 13 — Climate Action'].map(function (g) {
+                          return '<option value="' + g + '" ' + ((state.projectSdgs[i] || '') === g ? 'selected' : '') + '>' + g + '</option>';
+                        }).join('') +
+                      '</select>' +
+                    '</label>';
+                  }).join('') +
+                '</div>' +
+                '<div>' +
+                  '<button id="stud-save-sdg-btn" type="button" class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-sm">Save 3 SDGs</button>' +
+                '</div>' +
+              '</div>' +
               (canEdit
                 ? '<div class="flex flex-wrap items-end gap-3 p-4 rounded-sm bg-surface-container-low border border-outline-variant">' +
-                    '<label class="flex flex-col gap-1 flex-1 min-w-[220px]">' +
-                      '<span class="font-label text-label-sm text-on-surface">Add Student to Team</span>' +
-                      '<select id="team-add-select" class="px-3 py-2 rounded-sm border border-outline-variant bg-surface text-sm" ' + (atMax || !candidates.length ? 'disabled' : '') + '>' +
-                        (candidates.length
-                          ? candidates.map(function (c) { return '<option value="' + escapeHtml(c.usn) + '">' + escapeHtml(c.usn) + ' — ' + escapeHtml(c.name) + ' (CGPA ' + c.cgpa + ')</option>'; }).join('')
-                          : '<option value="">No eligible students left</option>') +
-                      '</select>' +
+                    '<label class="flex flex-col gap-1 flex-1 min-w-[170px]">' +
+                      '<span class="font-label text-label-sm text-on-surface">Student Name *</span>' +
+                      '<input id="team-add-name" type="text" placeholder="Enter full name" class="px-3 py-2 rounded-sm border border-outline-variant bg-surface text-sm" ' + (atMax ? 'disabled' : '') + '>' +
                     '</label>' +
-                    '<button id="team-add-btn" type="button" ' + (atMax || !candidates.length ? 'disabled' : '') + ' class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-sm disabled:opacity-50">+ Add Student</button>' +
+                    '<label class="flex flex-col gap-1 w-44">' +
+                      '<span class="font-label text-label-sm text-on-surface">USN *</span>' +
+                      '<input id="team-add-usn" type="text" placeholder="4SF23CS088" class="px-3 py-2 rounded-sm border border-outline-variant bg-surface text-sm uppercase" ' + (atMax ? 'disabled' : '') + '>' +
+                    '</label>' +
+                    '<label class="flex flex-col gap-1 w-28">' +
+                      '<span class="font-label text-label-sm text-on-surface">CGPA *</span>' +
+                      '<input id="team-add-cgpa" type="number" step="0.01" min="0" max="10" placeholder="8.5" class="px-3 py-2 rounded-sm border border-outline-variant bg-surface text-sm" ' + (atMax ? 'disabled' : '') + '>' +
+                    '</label>' +
+                    '<button id="team-add-btn" type="button" ' + (atMax ? 'disabled' : '') + ' class="px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-sm disabled:opacity-50">+ Add Student</button>' +
                     (atMax ? '<span class="text-xs text-error font-medium">Maximum group size (4) reached. Remove a member to add another.</span>' : '') +
                   '</div>'
                 : '<div class="p-3 rounded-sm bg-error-container text-on-error-container text-sm">This group is frozen. Only Project Coordinator can modify membership.</div>') +
@@ -1211,6 +1438,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             '</section>';
         }
 
+        if (routeId === 'stud-skill' && !state.activityStatus.skillLab) {
+          return pageHeader(roleCfg.label, 'Skill Lab Closed', badge('error', 'Closed by Coordinator')) +
+            '<div class="bg-surface border border-outline-variant rounded p-8 text-center">' +
+              '<p class="text-body-md text-on-surface-variant mb-4">Skill Lab is currently closed by the Skill Lab Coordinator. Students cannot access it. Coordinators and HODs can still view previous year records.</p>' +
+              '<button type="button" data-go="stud-activities" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-sm">&larr; Back to Academic Activities</button>' +
+            '</div>';
+        }
+
         if (routeId === 'stud-skill') {
           const tags = ['All', 'Cloud', 'AI / ML', 'Security', 'Web Eng'];
           const filtered = SKILL_COURSES_CATALOG.filter(function (c) {
@@ -1310,7 +1545,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         }
 
         if (routeId === 'sl-dashboard') {
+          const stSkill = state.activityStatus.skillLab;
           return pageHeader(roleCfg.label, title, '<button data-go="sl-courses" class="nav-jump px-4 py-2 rounded-sm bg-primary text-on-primary font-label text-label-lg">Manage Skill Courses</button>') +
+            '<section class="bg-surface border border-outline-variant rounded p-4 shadow-sm flex flex-wrap items-center justify-between gap-4">' +
+              '<div><h2 class="font-title text-title-md text-on-surface">Skill Lab Student Access Control</h2><p class="text-xs text-on-surface-variant">When closed, students cannot access Skill Lab. Coordinators &amp; HODs can still view previous year records.</p></div>' +
+              '<button type="button" data-toggle-act="skillLab" class="toggle-activity-btn px-3.5 py-2 rounded-sm text-xs font-semibold border ' + (stSkill ? 'bg-success-container text-on-success-container border-success/40' : 'bg-error-container text-on-error-container border-error/40') + '">Skill Lab: ' + (stSkill ? 'Active (Click to Close)' : 'Closed (Click to Open)') + '</button>' +
+            '</section>' +
             '<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">' +
               kpiCard('Total Skill Courses', '12', '8 external providers', 'menu_book') +
               kpiCard('Enrolled Students', '684', '96% seat fill', 'how_to_reg') +
@@ -1545,8 +1785,6 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       function renderApp() {
         const roleCfg = ROLES[state.role];
-        const roleSwitcher = document.getElementById('role-switcher');
-        if (roleSwitcher && roleSwitcher.value !== state.role) roleSwitcher.value = state.role;
         document.getElementById('sidebar-role-label').textContent = roleCfg.label;
         document.getElementById('user-name').textContent = roleCfg.userName;
         document.getElementById('user-initials').textContent = roleCfg.userInitials;
@@ -1603,14 +1841,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             state.diaryMode = 'list';
             state.selectedDiaryId = null;
             window.location.hash = '#' + state.role + '/' + state.route;
-            renderApp();
+            document.getElementById('role-switcher').value = state.role;
+      renderApp();
           });
         });
 
         document.querySelectorAll('.skill-tag-btn').forEach(function (btn) {
           btn.addEventListener('click', function () {
             state.skillFilter = btn.getAttribute('data-skill-tag');
-            renderApp();
+            document.getElementById('role-switcher').value = state.role;
+      renderApp();
           });
         });
 
@@ -1621,7 +1861,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               state.skillPrefs.push(code);
               state.studPrefSaved = false;
               saveSkillPrefs();
-              renderApp();
+              document.getElementById('role-switcher').value = state.role;
+      renderApp();
               showToast(code + ' added to your Skill Lab preferences.');
             }
           });
@@ -1633,7 +1874,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             state.skillPrefs = state.skillPrefs.filter(function (c) { return c !== code; });
             state.studPrefSaved = false;
             saveSkillPrefs();
-            renderApp();
+            document.getElementById('role-switcher').value = state.role;
+      renderApp();
             showToast(code + ' removed from preferences.');
           });
         });
@@ -1650,7 +1892,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             state.skillPrefs[target] = tmp;
             state.studPrefSaved = false;
             saveSkillPrefs();
-            renderApp();
+            document.getElementById('role-switcher').value = state.role;
+      renderApp();
           });
         });
 
@@ -1664,13 +1907,30 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             showToast('Maximum group size (4) reached.');
             return;
           }
-          const sel = document.getElementById('team-add-select');
-          if (!sel || !sel.value) return;
-          const student = AVAILABLE_STUDENTS.find(function (s) { return s.usn === sel.value; });
-          if (!student) return;
+          const nameEl = document.getElementById('team-add-name');
+          const usnEl = document.getElementById('team-add-usn');
+          const cgpaEl = document.getElementById('team-add-cgpa');
+          const name = nameEl ? nameEl.value.trim() : '';
+          const usn = usnEl ? usnEl.value.trim().toUpperCase() : '';
+          const cgpaNum = cgpaEl ? Number(cgpaEl.value) : NaN;
+          if (!name || !usn || isNaN(cgpaNum) || cgpaEl.value.trim() === '') {
+            showToast('Please fill in Student Name, USN, and CGPA.');
+            return;
+          }
+          if (cgpaNum < 0 || cgpaNum > 10) {
+            showToast('CGPA must be between 0 and 10.');
+            return;
+          }
+          if (state.teamMembers.some(function (m) { return m.usn.toUpperCase() === usn; })) {
+            showToast('Student with USN ' + usn + ' is already in the team.');
+            return;
+          }
+          const student = { usn: usn, name: name, cgpa: Number(cgpaNum.toFixed(2)) };
           state.teamMembers.push({ usn: student.usn, name: student.name, role: 'Member', cgpa: student.cgpa });
+          state.teamActivity.unshift({ msg: 'Added ' + student.name + ' (' + student.usn + ') to GRP-CSE-014 (' + state.teamMembers.length + '/4)', time: 'Just now' });
           saveTeamMembers();
-          renderApp();
+          document.getElementById('role-switcher').value = state.role;
+      renderApp();
           showToast(student.name + ' (' + student.usn + ') added to GRP-CSE-014.');
         });
 
@@ -1687,8 +1947,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             const usn = btn.getAttribute('data-remove-usn');
             const target = state.teamMembers.find(function (m) { return m.usn === usn; });
             state.teamMembers = state.teamMembers.filter(function (m) { return m.usn !== usn; });
+            state.teamActivity.unshift({ msg: 'Removed ' + (target ? target.name : usn) + ' (' + usn + ') from GRP-CSE-014 (' + state.teamMembers.length + '/4)', time: 'Just now' });
             saveTeamMembers();
-            renderApp();
+            document.getElementById('role-switcher').value = state.role;
+      renderApp();
             showToast((target ? target.name : usn) + ' removed from GRP-CSE-014.');
           });
         });
@@ -1697,14 +1959,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         if (pdNewBtn) pdNewBtn.addEventListener('click', function () {
           state.diaryMode = 'new';
           state.selectedDiaryId = null;
-          renderApp();
+          document.getElementById('role-switcher').value = state.role;
+      renderApp();
         });
 
         document.querySelectorAll('.pd-open-btn').forEach(function (btn) {
           btn.addEventListener('click', function () {
             state.diaryMode = 'view';
             state.selectedDiaryId = btn.getAttribute('data-open-diary');
-            renderApp();
+            document.getElementById('role-switcher').value = state.role;
+      renderApp();
           });
         });
 
@@ -1712,7 +1976,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         if (pdBackBtn) pdBackBtn.addEventListener('click', function () {
           state.diaryMode = 'list';
           state.selectedDiaryId = null;
-          renderApp();
+          document.getElementById('role-switcher').value = state.role;
+      renderApp();
         });
 
         const pdDateInput = document.getElementById('pd-date');
@@ -1747,7 +2012,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           });
           saveDiaryReports();
           state.diaryMode = 'list';
-          renderApp();
+          document.getElementById('role-switcher').value = state.role;
+      renderApp();
           showToast('Project Diary ' + padMeetingNo(nextNo) + ' submitted to Guide.');
         });
 
@@ -1760,15 +2026,232 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           rep.guideName = ROLES.guide.userName;
           rep.guideSignedDate = new Date().toISOString().slice(0, 10);
           saveDiaryReports();
-          renderApp();
+          document.getElementById('role-switcher').value = state.role;
+      renderApp();
           showToast('Project Diary ' + padMeetingNo(rep.meetingNo) + ' signed and dated by Guide.');
+        });
+
+        const coordAssignGuideBtn = document.getElementById('coord-assign-guide-btn');
+        if (coordAssignGuideBtn) coordAssignGuideBtn.addEventListener('click', function () {
+          const sel = document.getElementById('coord-assign-guide-select');
+          if (!sel) return;
+          state.chosenFaculty = sel.value;
+          state.guideAssigned = true;
+          const nd = document.getElementById('notif-dot'); if (nd) nd.hidden = true;
+          const np = document.getElementById('notif-popover'); if (np) np.hidden = true;
+          state.teamActivity = state.teamActivity.filter(function (ev) { return !/Notification sent|submitted 3 problem/i.test(ev.msg); });
+          saveAppState();
+          renderApp();
+          showToast('Assigned guide: ' + state.chosenFaculty);
+        });
+
+        const coordFreezeBtn = document.getElementById('coord-freeze-group-btn');
+        if (coordFreezeBtn) coordFreezeBtn.addEventListener('click', function () {
+          state.groupFrozen = !state.groupFrozen;
+          state.teamActivity.unshift({ msg: 'GRP-CSE-014 ' + (state.groupFrozen ? 'FROZEN' : 'UNFROZEN') + ' by Project Coordinator', time: 'Just now' });
+          saveAppState();
+          renderApp();
+          showToast('GRP-CSE-014 is now ' + (state.groupFrozen ? 'FROZEN (students cannot edit team).' : 'UNFROZEN (students can edit team).'));
+        });
+
+        const studSdgBtn = document.getElementById('stud-save-sdg-btn');
+        if (studSdgBtn) studSdgBtn.addEventListener('click', function () {
+          const g0 = document.getElementById('stud-sdg-0').value;
+          const g1 = document.getElementById('stud-sdg-1').value;
+          const g2 = document.getElementById('stud-sdg-2').value;
+          state.projectSdgs = [g0, g1, g2];
+          state.projectSdg = g0;
+          state.teamActivity.unshift({ msg: 'Updated 3 SDG Goals', time: 'Just now' });
+          saveAppState();
+          renderApp();
+          showToast('Saved 3 SDG Goals!');
+        });
+
+        const studFacBtn = document.getElementById('stud-save-faculty-btn');
+        if (studFacBtn) studFacBtn.addEventListener('click', function () {
+          const p0 = document.getElementById('stud-pref-0').value;
+          const p1 = document.getElementById('stud-pref-1').value;
+          const p2 = document.getElementById('stud-pref-2').value;
+          state.facultyPrefs = [p0, p1, p2];
+          state.chosenFaculty = p0;
+          state.teamActivity.unshift({ msg: 'Notification sent to 1st preference guide: ' + p0 + ' (2nd: ' + p1 + ', 3rd: ' + p2 + ')', time: 'Just now' });
+          saveAppState();
+          renderApp();
+          showToast('Saved 3 preferences! Notification sent to ' + p0 + '.');
+        });
+
+        document.querySelectorAll('.coord-accept-ps-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const idx = Number(btn.getAttribute('data-accept-ps'));
+            state.acceptedStatementIdx = idx;
+            const nd = document.getElementById('notif-dot'); if (nd) nd.hidden = true;
+            const np = document.getElementById('notif-popover'); if (np) np.hidden = true;
+            state.teamActivity = state.teamActivity.filter(function (ev) { return !/Notification sent|submitted 3 problem/i.test(ev.msg); });
+            saveAppState();
+            renderApp();
+            showToast('Problem Statement ' + (idx + 1) + ' accepted!');
+          });
+        });
+
+        const guideApproveBtn = document.getElementById('guide-approve-grp-btn');
+        if (guideApproveBtn) guideApproveBtn.addEventListener('click', function () {
+          state.guideApprovedGroup = true;
+          state.teamActivity.unshift({ msg: 'GRP-CSE-014 approved by Guide ' + ROLES.guide.userName, time: 'Just now' });
+          saveAppState();
+          renderApp();
+          showToast('Group approved! Now fill in 3 problem statements.');
+        });
+
+        const csSaveBtn = document.getElementById('cs-save-btn');
+        if (csSaveBtn) csSaveBtn.addEventListener('click', function () {
+          const s = document.getElementById('cs-start').value;
+          const d = document.getElementById('cs-deadline').value;
+          if (!s || !d) { showToast('Please select both Starting Date and Deadline Date.'); return; }
+          state.synopsisStart = s;
+          state.synopsisDeadline = d;
+          state.teamActivity.unshift({ msg: 'Synopsis scheduled (' + s + ' to ' + d + '). Notification sent to students.', time: 'Just now' });
+          saveAppState();
+          renderApp();
+          showToast('Synopsis scheduled & students notified!');
+        });
+
+        const csAlertGuide = document.getElementById('cs-alert-guide-btn');
+        if (csAlertGuide) csAlertGuide.addEventListener('click', function () {
+          state.teamActivity.unshift({ msg: 'Overdue alert sent to Guide ' + state.chosenFaculty + ': GRP-CSE-014 has not submitted synopsis.', time: 'Just now' });
+          saveAppState();
+          renderApp();
+          showToast('Alert sent to assigned Guide: ' + state.chosenFaculty);
+        });
+
+        const csNotifyStu = document.getElementById('cs-notify-stu-btn');
+        if (csNotifyStu) csNotifyStu.addEventListener('click', function () {
+          state.teamActivity.unshift({ msg: 'Reminder notification sent to GRP-CSE-014 to submit synopsis.', time: 'Just now' });
+          saveAppState();
+          renderApp();
+          showToast('Alert notification sent to student team!');
+        });
+
+        const coordSynBtn = document.getElementById('coord-syn-save-btn');
+        if (coordSynBtn) coordSynBtn.addEventListener('click', function () {
+          const d = document.getElementById('coord-syn-date').value;
+          if (!d) { showToast('Please pick a synopsis submission date.'); return; }
+          state.synopsisDeadline = d;
+          saveAppState();
+          renderApp();
+          showToast('Synopsis submission scheduled for ' + d);
+        });
+
+        const studSynInput = document.getElementById('stud-syn-file-input');
+        if (studSynInput) studSynInput.addEventListener('change', function () {
+          const lbl = document.getElementById('stud-syn-file-label');
+          if (studSynInput.files && studSynInput.files[0]) {
+            const f = studSynInput.files[0];
+            if (lbl) lbl.textContent = f.name + ' (' + Math.max(1, Math.round(f.size / 1024)) + ' KB)';
+          }
+        });
+
+        const studSynBtn = document.getElementById('stud-syn-submit-btn');
+        if (studSynBtn) studSynBtn.addEventListener('click', function () {
+          const inp = document.getElementById('stud-syn-file-input');
+          let fileName = state.synopsisFile;
+          if (inp && inp.files && inp.files[0]) {
+            const file = inp.files[0];
+            fileName = file.name + ' (' + Math.max(1, Math.round(file.size / 1024)) + ' KB)';
+          }
+          if (!fileName) { showToast('Please choose a PDF/DOC synopsis file to upload.'); return; }
+          state.synopsisFile = fileName;
+          state.synopsisStatus = 'Submitted';
+          state.synopsisComment = '';
+          saveAppState();
+          renderApp();
+          showToast('Synopsis file uploaded & submitted to assigned Guide!');
+        });
+
+        const guideSynApprove = document.getElementById('guide-syn-approve-btn');
+        if (guideSynApprove) guideSynApprove.addEventListener('click', function () {
+          state.synopsisStatus = 'Approved';
+          state.synopsisComment = '';
+          saveAppState();
+          renderApp();
+          showToast('Synopsis approved! Now visible to Project Coordinator.');
+        });
+
+        const guideSynChanges = document.getElementById('guide-syn-changes-btn');
+        if (guideSynChanges) guideSynChanges.addEventListener('click', function () {
+          const note = prompt('Enter requested changes for the student:', 'Please refine methodology section.');
+          if (note === null) return;
+          state.synopsisStatus = 'Needs Changes';
+          state.synopsisComment = note.trim() || 'Please revise and resubmit.';
+          saveAppState();
+          renderApp();
+          showToast('Sent back to Student Dashboard with requested changes.');
+        });
+
+        const studOpenPsBtn = document.getElementById('stud-open-ps-btn');
+        if (studOpenPsBtn) studOpenPsBtn.addEventListener('click', function () {
+          state.showStudPsForm = !state.showStudPsForm;
+          renderApp();
+        });
+
+        const studClosePsBtn = document.getElementById('stud-close-ps-btn');
+        if (studClosePsBtn) studClosePsBtn.addEventListener('click', function () {
+          state.showStudPsForm = false;
+          renderApp();
+        });
+
+        const studSubmitPsBtn = document.getElementById('stud-submit-ps-btn');
+        if (studSubmitPsBtn) studSubmitPsBtn.addEventListener('click', function () {
+          const s1 = document.getElementById('stud-ps-0').value.trim();
+          const s2 = document.getElementById('stud-ps-1').value.trim();
+          const s3 = document.getElementById('stud-ps-2').value.trim();
+          if (!s1 || !s2 || !s3) {
+            showToast('Please enter all 3 problem statements.');
+            return;
+          }
+          state.guideStatements = [s1, s2, s3];
+          state.acceptedStatementIdx = -1;
+          state.showStudPsForm = false;
+          state.teamActivity.unshift({ msg: 'Student submitted 3 problem statements for Coordinator approval', time: 'Just now' });
+          saveAppState();
+          renderApp();
+          showToast('3 problem statements submitted to Project Coordinator!');
+        });
+
+        const guidePsBtn = document.getElementById('guide-submit-ps-btn');
+        if (guidePsBtn) guidePsBtn.addEventListener('click', function () {
+          const s1 = document.getElementById('guide-ps-0').value.trim();
+          const s2 = document.getElementById('guide-ps-1').value.trim();
+          const s3 = document.getElementById('guide-ps-2').value.trim();
+          if (!s1 || !s2 || !s3) {
+            showToast('Please fill all 3 problem statements before submitting.');
+            return;
+          }
+          state.guideStatements = [s1, s2, s3];
+          state.teamActivity.unshift({ msg: 'Guide submitted 3 problem statements for GRP-CSE-014', time: 'Just now' });
+          saveAppState();
+          renderApp();
+          showToast('3 problem statements submitted to Project Coordinator.');
+        });
+
+        document.querySelectorAll('.toggle-activity-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const key = btn.getAttribute('data-toggle-act');
+            state.activityStatus[key] = !state.activityStatus[key];
+            const labelMap = { miniProject: 'Mini Project', majorProject: 'Major Project', skillLab: 'Skill Lab' };
+            const statusText = state.activityStatus[key] ? 'ACTIVE' : 'CLOSED';
+            state.teamActivity.unshift({ msg: labelMap[key] + ' marked ' + statusText + ' by ' + ROLES[state.role].label, time: 'Just now' });
+            saveAppState();
+            renderApp();
+            showToast(labelMap[key] + ' is now ' + statusText + ' for students.');
+          });
         });
 
         document.querySelectorAll('.nav-jump').forEach(function (btn) {
           btn.addEventListener('click', function () {
             state.route = btn.getAttribute('data-go');
             window.location.hash = '#' + state.role + '/' + state.route;
-            renderApp();
+            document.getElementById('role-switcher').value = state.role;
+      renderApp();
           });
         });
 
@@ -1779,7 +2262,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             return;
           }
           state.miniFinalAttempt++;
-          renderApp();
+          document.getElementById('role-switcher').value = state.role;
+      renderApp();
           showToast('Uploaded Final Report Attempt ' + state.miniFinalAttempt + ' of 4 (previous versions preserved).');
         });
 
@@ -1795,7 +2279,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         document.querySelectorAll('.wstep-btn').forEach(function (btn) {
           btn.addEventListener('click', function () {
             state.wizardStep = Number(btn.getAttribute('data-wstep'));
-            renderApp();
+            document.getElementById('role-switcher').value = state.role;
+      renderApp();
           });
         });
 
@@ -1810,14 +2295,16 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         const extBtn = document.getElementById('ext-submit-report');
         if (extBtn) extBtn.addEventListener('click', function () {
           state.extReportSubmitted = true;
-          renderApp();
+          document.getElementById('role-switcher').value = state.role;
+      renderApp();
           showToast('Report marks submitted. Viva evaluation is now unlocked.');
         });
 
         document.querySelectorAll('.topic-act-btn').forEach(function (btn) {
           btn.addEventListener('click', function () {
             state.topicStatus19 = btn.getAttribute('data-tact');
-            renderApp();
+            document.getElementById('role-switcher').value = state.role;
+      renderApp();
             showToast('Topic status updated to ' + state.topicStatus19 + '.');
           });
         });
@@ -1825,7 +2312,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         document.querySelectorAll('.cert-act-btn').forEach(function (btn) {
           btn.addEventListener('click', function () {
             state.slCertStatus = btn.getAttribute('data-cact');
-            renderApp();
+            document.getElementById('role-switcher').value = state.role;
+      renderApp();
             showToast('Certificate marked as ' + state.slCertStatus + '.');
           });
         });
@@ -1833,40 +2321,113 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         const guideSignBtn = document.getElementById('guide-sign-diary');
         if (guideSignBtn) guideSignBtn.addEventListener('click', function () {
           state.guideDiarySigned = true;
-          renderApp();
+          document.getElementById('role-switcher').value = state.role;
+      renderApp();
           showToast('Week 7 diary entry signed and logged.');
         });
 
         const studDiaryBtn = document.getElementById('stud-submit-diary');
         if (studDiaryBtn) studDiaryBtn.addEventListener('click', function () {
           state.studDiarySaved = true;
-          renderApp();
+          document.getElementById('role-switcher').value = state.role;
+      renderApp();
           showToast('Week 8 progress entry submitted to Faculty Guide.');
         });
 
         const studPrefBtn = document.getElementById('stud-save-pref');
         if (studPrefBtn) studPrefBtn.addEventListener('click', function () {
           state.studPrefSaved = true;
-          renderApp();
+          document.getElementById('role-switcher').value = state.role;
+      renderApp();
           showToast('Skill Lab preferences (1st, 2nd, 3rd) saved.');
         });
 
         document.querySelectorAll('#erp-main-view button[type="button"]').forEach(function (btn) {
-          if (btn.classList.contains('nav-jump') || btn.classList.contains('wstep-btn') || btn.classList.contains('topic-act-btn') || btn.classList.contains('cert-act-btn') || btn.id) return;
+          if (btn.classList.contains('nav-jump') || btn.classList.contains('wstep-btn') || btn.classList.contains('topic-act-btn') || btn.classList.contains('cert-act-btn') || btn.classList.contains('team-remove-btn') || btn.classList.contains('pd-open-btn') || btn.classList.contains('skill-tag-btn') || btn.classList.contains('skill-add-btn') || btn.classList.contains('skill-rem-btn') || btn.classList.contains('skill-move-btn') || btn.id) return;
           btn.addEventListener('click', function () {
             const label = btn.textContent.trim();
-            if (/Create|Add|Schedule|Upload|Assign/i.test(label)) {
+            if (/Create|Add|Schedule|Upload|Assign|Submit|Freeze|Unfreeze/i.test(label)) {
               openModal(label,
-                '<label class="flex flex-col gap-1"><span class="font-label text-label-sm">Reference / Title</span><input type="text" placeholder="Enter details..." class="px-3 py-2 rounded-sm border border-outline-variant"></label>' +
-                '<label class="flex flex-col gap-1"><span class="font-label text-label-sm">Remarks / Notes</span><textarea rows="2" placeholder="Optional academic notes..." class="px-3 py-2 rounded-sm border border-outline-variant"></textarea></label>',
+                '<label class="flex flex-col gap-1"><span class="font-label text-label-sm">Reference / Title</span><input id="modal-ref-input" type="text" placeholder="Enter details..." class="px-3 py-2 rounded-sm border border-outline-variant"></label>' +
+                '<label class="flex flex-col gap-1"><span class="font-label text-label-sm">Remarks / Notes</span><textarea id="modal-notes-input" rows="2" placeholder="Optional academic notes..." class="px-3 py-2 rounded-sm border border-outline-variant"></textarea></label>',
                 label + ' saved to Sahyadri ERP.'
               );
+              const confirmBtn = document.getElementById('modal-confirm');
+              if (confirmBtn) {
+                confirmBtn.onclick = function () {
+                  const refVal = (document.getElementById('modal-ref-input') || {}).value || '';
+                  if (/Freeze/i.test(label) && !/Unfreeze/i.test(label)) state.groupFrozen = true;
+                  if (/Unfreeze/i.test(label)) state.groupFrozen = false;
+                  state.teamActivity.unshift({
+                    msg: label + (refVal.trim() ? ': ' + refVal.trim() : '') + ' (' + ROLES[state.role].label + ')',
+                    time: 'Just now'
+                  });
+                  saveAppState();
+                  document.getElementById('erp-modal').hidden = true;
+                  document.getElementById('role-switcher').value = state.role;
+      renderApp();
+                  showToast(label + ' saved.');
+                };
+              }
             } else {
+              state.teamActivity.unshift({ msg: label + ' (' + ROLES[state.role].label + ')', time: 'Just now' });
+              saveAppState();
               showToast(label + ' completed.');
             }
           });
         });
       }
+
+      const BACKEND_STATE_KEY = 'sahyadri_erp_backend_state_v1';
+      function saveAppState() {
+        try {
+          localStorage.setItem(BACKEND_STATE_KEY, JSON.stringify({
+            extReportSubmitted: state.extReportSubmitted,
+            topicStatus19: state.topicStatus19,
+            slCertStatus: state.slCertStatus,
+            guideDiarySigned: state.guideDiarySigned,
+            studDiarySaved: state.studDiarySaved,
+            studPrefSaved: state.studPrefSaved,
+            miniFinalAttempt: state.miniFinalAttempt,
+            majorTeamMode: state.majorTeamMode,
+            majorGuideMode: state.majorGuideMode,
+            majorTopicMode: state.majorTopicMode,
+            groupFrozen: state.groupFrozen,
+            chosenFaculty: state.chosenFaculty,
+            guideAssigned: state.guideAssigned,
+            projectSdg: state.projectSdg,
+            projectSdgs: state.projectSdgs,
+            projectDomain: state.projectDomain,
+            facultyPrefs: state.facultyPrefs,
+            guideApprovedGroup: state.guideApprovedGroup,
+            guideStatements: state.guideStatements,
+            acceptedStatementIdx: state.acceptedStatementIdx,
+            synopsisStart: state.synopsisStart,
+            synopsisDeadline: state.synopsisDeadline,
+            synopsisFile: state.synopsisFile,
+            synopsisStatus: state.synopsisStatus,
+            synopsisComment: state.synopsisComment,
+            activityStatus: state.activityStatus,
+            teamActivity: state.teamActivity
+          }));
+        } catch (e) {}
+      }
+      function loadAppState() {
+        try {
+          const raw = localStorage.getItem(BACKEND_STATE_KEY);
+          if (raw) {
+            const saved = JSON.parse(raw);
+            Object.assign(state, saved);
+          }
+        } catch (e) {}
+      }
+
+      const origRenderApp = renderApp;
+      renderApp = function () {
+        saveAppState();
+        return origRenderApp();
+      };
+      loadAppState();
 
       document.getElementById('global-search').addEventListener('input', applyTableFilter);
 
@@ -1888,7 +2449,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         state.role = e.target.value;
         state.route = ROLES[state.role].nav[0].id;
         state.wizardStep = 1;
-        renderApp();
+        document.getElementById('role-switcher').value = state.role;
+      renderApp();
       });
 
       document.getElementById('sidebar-toggle').addEventListener('click', function () {
@@ -1898,6 +2460,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         document.querySelectorAll('.sidebar-label').forEach(function (el) { el.hidden = isCollapsed; });
       });
 
+      document.getElementById('role-switcher').value = state.role;
       renderApp();
     })();
   </script>
